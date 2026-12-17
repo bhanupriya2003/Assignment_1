@@ -1,0 +1,7652 @@
+[
+ {
+  "loan_id": "L90001",
+  "member_id": "M9630",
+  "book_id": "B1086",
+  "issue_date": {
+   "$date": "2026-01-06T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-01-20T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "member_id M9630 does not exist"
+ },
+ {
+  "loan_id": "L90002",
+  "member_id": "M9235",
+  "book_id": "B0094",
+  "issue_date": {
+   "$date": "2025-11-11T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-11-25T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-12-11T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 80,
+  "reject_reason": "member_id M9235 does not exist"
+ },
+ {
+  "loan_id": "L90003",
+  "member_id": "M9053",
+  "book_id": "B1265",
+  "issue_date": {
+   "$date": "2025-05-16T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-05-30T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-06-20T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 105,
+  "reject_reason": "member_id M9053 does not exist"
+ },
+ {
+  "loan_id": "L90004",
+  "member_id": "M9973",
+  "book_id": "B1223",
+  "issue_date": {
+   "$date": "2025-06-30T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-07-14T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-07-07T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "member_id M9973 does not exist"
+ },
+ {
+  "loan_id": "L90005",
+  "member_id": "M9585",
+  "book_id": "B1269",
+  "issue_date": {
+   "$date": "2025-09-09T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-09-23T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-09-23T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "member_id M9585 does not exist"
+ },
+ {
+  "loan_id": "L90006",
+  "member_id": "M9718",
+  "book_id": "B0397",
+  "issue_date": {
+   "$date": "2025-10-19T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-11-02T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-11-03T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 5,
+  "reject_reason": "member_id M9718 does not exist"
+ },
+ {
+  "loan_id": "L90007",
+  "member_id": "M9583",
+  "book_id": "B1400",
+  "issue_date": {
+   "$date": "2025-08-18T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-09-01T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-08-28T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "member_id M9583 does not exist"
+ },
+ {
+  "loan_id": "L90008",
+  "member_id": "M9531",
+  "book_id": "B0479",
+  "issue_date": {
+   "$date": "2025-03-05T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-03-19T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-03-17T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "member_id M9531 does not exist"
+ },
+ {
+  "loan_id": "L90009",
+  "member_id": "M9719",
+  "book_id": "B0763",
+  "issue_date": {
+   "$date": "2025-08-09T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-08-23T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-08-31T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 40,
+  "reject_reason": "member_id M9719 does not exist"
+ },
+ {
+  "loan_id": "L90010",
+  "member_id": "M9165",
+  "book_id": "B0895",
+  "issue_date": {
+   "$date": "2025-12-19T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-01-02T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-01-19T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 85,
+  "reject_reason": "member_id M9165 does not exist"
+ },
+ {
+  "loan_id": "L90011",
+  "member_id": "M9814",
+  "book_id": "B0532",
+  "issue_date": {
+   "$date": "2025-11-08T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-11-22T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-11-15T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "member_id M9814 does not exist"
+ },
+ {
+  "loan_id": "L90012",
+  "member_id": "M9203",
+  "book_id": "B0834",
+  "issue_date": {
+   "$date": "2026-02-03T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-02-17T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-02-27T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 50,
+  "reject_reason": "member_id M9203 does not exist"
+ },
+ {
+  "loan_id": "L90013",
+  "member_id": "M9201",
+  "book_id": "B0286",
+  "issue_date": {
+   "$date": "2025-07-08T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-07-22T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-07-18T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "member_id M9201 does not exist"
+ },
+ {
+  "loan_id": "L90014",
+  "member_id": "M9855",
+  "book_id": "B0112",
+  "issue_date": {
+   "$date": "2025-06-01T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-06-15T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-06-17T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 10,
+  "reject_reason": "member_id M9855 does not exist"
+ },
+ {
+  "loan_id": "L90015",
+  "member_id": "M9995",
+  "book_id": "B1390",
+  "issue_date": {
+   "$date": "2025-01-15T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-01-29T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-02-11T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 65,
+  "reject_reason": "member_id M9995 does not exist"
+ },
+ {
+  "loan_id": "L90016",
+  "member_id": "M9812",
+  "book_id": "B0810",
+  "issue_date": {
+   "$date": "2026-04-15T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-04-29T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-05-13T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 70,
+  "reject_reason": "member_id M9812 does not exist"
+ },
+ {
+  "loan_id": "L90017",
+  "member_id": "M9747",
+  "book_id": "B1344",
+  "issue_date": {
+   "$date": "2026-06-07T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-06-21T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-06-15T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "member_id M9747 does not exist"
+ },
+ {
+  "loan_id": "L90018",
+  "member_id": "M9143",
+  "book_id": "B0994",
+  "issue_date": {
+   "$date": "2025-08-24T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-09-07T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-09-04T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "member_id M9143 does not exist"
+ },
+ {
+  "loan_id": "L90019",
+  "member_id": "M9911",
+  "book_id": "B0571",
+  "issue_date": {
+   "$date": "2025-03-17T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-03-31T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-03-24T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "member_id M9911 does not exist"
+ },
+ {
+  "loan_id": "L90020",
+  "member_id": "M9089",
+  "book_id": "B1131",
+  "issue_date": {
+   "$date": "2025-08-30T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-09-13T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-09-09T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "member_id M9089 does not exist"
+ },
+ {
+  "loan_id": "L90021",
+  "member_id": "M9357",
+  "book_id": "B0485",
+  "issue_date": {
+   "$date": "2025-02-05T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-02-19T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-02-28T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 45,
+  "reject_reason": "member_id M9357 does not exist"
+ },
+ {
+  "loan_id": "L90022",
+  "member_id": "M9211",
+  "book_id": "B0014",
+  "issue_date": {
+   "$date": "2026-01-06T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-01-20T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-02-07T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 90,
+  "reject_reason": "member_id M9211 does not exist"
+ },
+ {
+  "loan_id": "L90023",
+  "member_id": "M9928",
+  "book_id": "B1372",
+  "issue_date": {
+   "$date": "2025-09-15T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-09-29T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-10-16T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 85,
+  "reject_reason": "member_id M9928 does not exist"
+ },
+ {
+  "loan_id": "L90024",
+  "member_id": "M9681",
+  "book_id": "B0492",
+  "issue_date": {
+   "$date": "2025-07-18T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-08-01T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-08-11T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 50,
+  "reject_reason": "member_id M9681 does not exist"
+ },
+ {
+  "loan_id": "L90025",
+  "member_id": "M9171",
+  "book_id": "B0813",
+  "issue_date": {
+   "$date": "2025-08-08T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-08-22T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-08-20T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "member_id M9171 does not exist"
+ },
+ {
+  "loan_id": "L90026",
+  "member_id": "M9530",
+  "book_id": "B0716",
+  "issue_date": {
+   "$date": "2025-05-31T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-06-14T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-06-04T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "member_id M9530 does not exist"
+ },
+ {
+  "loan_id": "L90027",
+  "member_id": "M9891",
+  "book_id": "B0689",
+  "issue_date": {
+   "$date": "2025-02-13T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-02-27T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-03-16T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 85,
+  "reject_reason": "member_id M9891 does not exist"
+ },
+ {
+  "loan_id": "L90028",
+  "member_id": "M9889",
+  "book_id": "B0241",
+  "issue_date": {
+   "$date": "2026-06-11T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-06-25T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-07-08T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 65,
+  "reject_reason": "member_id M9889 does not exist"
+ },
+ {
+  "loan_id": "L90029",
+  "member_id": "M9187",
+  "book_id": "B0581",
+  "issue_date": {
+   "$date": "2025-08-16T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-08-30T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-08-28T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "member_id M9187 does not exist"
+ },
+ {
+  "loan_id": "L90030",
+  "member_id": "M9794",
+  "book_id": "B0016",
+  "issue_date": {
+   "$date": "2025-06-06T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-06-20T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-06-12T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "member_id M9794 does not exist"
+ },
+ {
+  "loan_id": "L90031",
+  "member_id": "M9802",
+  "book_id": "B0745",
+  "issue_date": {
+   "$date": "2025-12-19T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-01-02T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-12-24T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "member_id M9802 does not exist"
+ },
+ {
+  "loan_id": "L90032",
+  "member_id": "M9221",
+  "book_id": "B1362",
+  "issue_date": {
+   "$date": "2026-01-07T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-01-21T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-02-08T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 90,
+  "reject_reason": "member_id M9221 does not exist"
+ },
+ {
+  "loan_id": "L90033",
+  "member_id": "M9249",
+  "book_id": "B0686",
+  "issue_date": {
+   "$date": "2026-03-04T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-03-18T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-03-28T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 50,
+  "reject_reason": "member_id M9249 does not exist"
+ },
+ {
+  "loan_id": "L90034",
+  "member_id": "M9155",
+  "book_id": "B0374",
+  "issue_date": {
+   "$date": "2025-02-19T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-03-05T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-03-05T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "member_id M9155 does not exist"
+ },
+ {
+  "loan_id": "L90035",
+  "member_id": "M9800",
+  "book_id": "B1376",
+  "issue_date": {
+   "$date": "2025-09-09T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-09-23T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-09-30T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 35,
+  "reject_reason": "member_id M9800 does not exist"
+ },
+ {
+  "loan_id": "L90036",
+  "member_id": "M9049",
+  "book_id": "B0175",
+  "issue_date": {
+   "$date": "2025-09-28T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-10-12T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-10-01T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "member_id M9049 does not exist"
+ },
+ {
+  "loan_id": "L90037",
+  "member_id": "M9086",
+  "book_id": "B0244",
+  "issue_date": {
+   "$date": "2026-01-01T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-01-15T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-01-30T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 75,
+  "reject_reason": "member_id M9086 does not exist"
+ },
+ {
+  "loan_id": "L90038",
+  "member_id": "M9517",
+  "book_id": "B1467",
+  "issue_date": {
+   "$date": "2025-04-24T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-05-08T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-05-26T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 90,
+  "reject_reason": "member_id M9517 does not exist"
+ },
+ {
+  "loan_id": "L90039",
+  "member_id": "M9425",
+  "book_id": "B0688",
+  "issue_date": {
+   "$date": "2025-09-03T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-09-17T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-10-01T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 70,
+  "reject_reason": "member_id M9425 does not exist"
+ },
+ {
+  "loan_id": "L90040",
+  "member_id": "M9729",
+  "book_id": "B1147",
+  "issue_date": {
+   "$date": "2026-06-18T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-07-02T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-07-22T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 100,
+  "reject_reason": "member_id M9729 does not exist"
+ },
+ {
+  "loan_id": "L90041",
+  "member_id": "M9110",
+  "book_id": "B1089",
+  "issue_date": {
+   "$date": "2025-09-17T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-10-01T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-10-10T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 45,
+  "reject_reason": "member_id M9110 does not exist"
+ },
+ {
+  "loan_id": "L90042",
+  "member_id": "M9969",
+  "book_id": "B0374",
+  "issue_date": {
+   "$date": "2025-01-05T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-01-19T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-02-08T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 100,
+  "reject_reason": "member_id M9969 does not exist"
+ },
+ {
+  "loan_id": "L90043",
+  "member_id": "M9772",
+  "book_id": "B1281",
+  "issue_date": {
+   "$date": "2026-01-07T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-01-21T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-01-15T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "member_id M9772 does not exist"
+ },
+ {
+  "loan_id": "L90044",
+  "member_id": "M9829",
+  "book_id": "B1213",
+  "issue_date": {
+   "$date": "2025-12-20T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-01-03T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-01-16T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 65,
+  "reject_reason": "member_id M9829 does not exist"
+ },
+ {
+  "loan_id": "L90045",
+  "member_id": "M9384",
+  "book_id": "B0023",
+  "issue_date": {
+   "$date": "2025-07-02T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-07-16T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-07-11T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "member_id M9384 does not exist"
+ },
+ {
+  "loan_id": "L90046",
+  "member_id": "M9175",
+  "book_id": "B0802",
+  "issue_date": {
+   "$date": "2026-03-17T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-03-31T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-03-26T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "member_id M9175 does not exist"
+ },
+ {
+  "loan_id": "L90047",
+  "member_id": "M9405",
+  "book_id": "B0054",
+  "issue_date": {
+   "$date": "2025-09-27T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-10-11T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-10-07T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "member_id M9405 does not exist"
+ },
+ {
+  "loan_id": "L90048",
+  "member_id": "M9654",
+  "book_id": "B0268",
+  "issue_date": {
+   "$date": "2025-12-28T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-01-11T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 10,
+  "reject_reason": "member_id M9654 does not exist"
+ },
+ {
+  "loan_id": "L90049",
+  "member_id": "M9293",
+  "book_id": "B1251",
+  "issue_date": {
+   "$date": "2026-02-22T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-03-08T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-03-22T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 70,
+  "reject_reason": "member_id M9293 does not exist"
+ },
+ {
+  "loan_id": "L90050",
+  "member_id": "M9359",
+  "book_id": "B0787",
+  "issue_date": {
+   "$date": "2025-08-21T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-09-04T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-09-08T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 20,
+  "reject_reason": "member_id M9359 does not exist"
+ },
+ {
+  "loan_id": "L90051",
+  "member_id": "M9395",
+  "book_id": "B1469",
+  "issue_date": {
+   "$date": "2025-03-29T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-04-12T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-04-27T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 75,
+  "reject_reason": "member_id M9395 does not exist"
+ },
+ {
+  "loan_id": "L90052",
+  "member_id": "M9055",
+  "book_id": "B1275",
+  "issue_date": {
+   "$date": "2025-06-07T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-06-21T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-06-20T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "member_id M9055 does not exist"
+ },
+ {
+  "loan_id": "L90053",
+  "member_id": "M9600",
+  "book_id": "B0887",
+  "issue_date": {
+   "$date": "2025-08-18T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-09-01T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-09-05T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 20,
+  "reject_reason": "member_id M9600 does not exist"
+ },
+ {
+  "loan_id": "L90054",
+  "member_id": "M9526",
+  "book_id": "B1255",
+  "issue_date": {
+   "$date": "2025-01-21T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-02-04T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-02-09T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 25,
+  "reject_reason": "member_id M9526 does not exist"
+ },
+ {
+  "loan_id": "L90055",
+  "member_id": "M9043",
+  "book_id": "B1269",
+  "issue_date": {
+   "$date": "2026-06-05T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-06-19T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-06-08T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "member_id M9043 does not exist"
+ },
+ {
+  "loan_id": "L90056",
+  "member_id": "M9468",
+  "book_id": "B0665",
+  "issue_date": {
+   "$date": "2025-01-19T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-02-02T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-02-11T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 45,
+  "reject_reason": "member_id M9468 does not exist"
+ },
+ {
+  "loan_id": "L90057",
+  "member_id": "M9533",
+  "book_id": "B0998",
+  "issue_date": {
+   "$date": "2026-05-04T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-05-18T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-06-01T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 70,
+  "reject_reason": "member_id M9533 does not exist"
+ },
+ {
+  "loan_id": "L90058",
+  "member_id": "M9451",
+  "book_id": "B1310",
+  "issue_date": {
+   "$date": "2025-04-11T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-04-25T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-05-09T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 70,
+  "reject_reason": "member_id M9451 does not exist"
+ },
+ {
+  "loan_id": "L90059",
+  "member_id": "M9129",
+  "book_id": "B0179",
+  "issue_date": {
+   "$date": "2026-06-03T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-06-17T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-06-26T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 45,
+  "reject_reason": "member_id M9129 does not exist"
+ },
+ {
+  "loan_id": "L90060",
+  "member_id": "M9666",
+  "book_id": "B1389",
+  "issue_date": {
+   "$date": "2025-04-19T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-05-03T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-04-29T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "member_id M9666 does not exist"
+ },
+ {
+  "loan_id": "L90061",
+  "member_id": "M9090",
+  "book_id": "B0727",
+  "issue_date": {
+   "$date": "2026-02-12T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-02-26T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-03-08T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 50,
+  "reject_reason": "member_id M9090 does not exist"
+ },
+ {
+  "loan_id": "L90062",
+  "member_id": "M9970",
+  "book_id": "B0219",
+  "issue_date": {
+   "$date": "2025-07-23T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-08-06T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-07-27T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "member_id M9970 does not exist"
+ },
+ {
+  "loan_id": "L90063",
+  "member_id": "M9065",
+  "book_id": "B0917",
+  "issue_date": {
+   "$date": "2025-06-28T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-07-12T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-07-21T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 45,
+  "reject_reason": "member_id M9065 does not exist"
+ },
+ {
+  "loan_id": "L90064",
+  "member_id": "M9228",
+  "book_id": "B0828",
+  "issue_date": {
+   "$date": "2025-06-24T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-07-08T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-07-20T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 60,
+  "reject_reason": "member_id M9228 does not exist"
+ },
+ {
+  "loan_id": "L90065",
+  "member_id": "M9671",
+  "book_id": "B1338",
+  "issue_date": {
+   "$date": "2025-01-10T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-01-24T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-02-10T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 85,
+  "reject_reason": "member_id M9671 does not exist"
+ },
+ {
+  "loan_id": "L90066",
+  "member_id": "M9812",
+  "book_id": "B0297",
+  "issue_date": {
+   "$date": "2026-03-22T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-04-05T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-04-03T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "member_id M9812 does not exist"
+ },
+ {
+  "loan_id": "L90067",
+  "member_id": "M9794",
+  "book_id": "B0333",
+  "issue_date": {
+   "$date": "2026-04-08T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-04-22T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-04-14T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "member_id M9794 does not exist"
+ },
+ {
+  "loan_id": "L90068",
+  "member_id": "M9567",
+  "book_id": "B1272",
+  "issue_date": {
+   "$date": "2026-04-03T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-04-17T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-05-05T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 90,
+  "reject_reason": "member_id M9567 does not exist"
+ },
+ {
+  "loan_id": "L90069",
+  "member_id": "M9993",
+  "book_id": "B0729",
+  "issue_date": {
+   "$date": "2025-12-11T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-12-25T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-12-31T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 30,
+  "reject_reason": "member_id M9993 does not exist"
+ },
+ {
+  "loan_id": "L90070",
+  "member_id": "M9309",
+  "book_id": "B0228",
+  "issue_date": {
+   "$date": "2025-07-22T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-08-05T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-08-26T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 105,
+  "reject_reason": "member_id M9309 does not exist"
+ },
+ {
+  "loan_id": "L90071",
+  "member_id": "M9497",
+  "book_id": "B1263",
+  "issue_date": {
+   "$date": "2025-11-06T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-11-20T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-11-24T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 20,
+  "reject_reason": "member_id M9497 does not exist"
+ },
+ {
+  "loan_id": "L90072",
+  "member_id": "M9649",
+  "book_id": "B0768",
+  "issue_date": {
+   "$date": "2026-06-17T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-07-01T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-06-23T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "member_id M9649 does not exist"
+ },
+ {
+  "loan_id": "L90073",
+  "member_id": "M9860",
+  "book_id": "B0783",
+  "issue_date": {
+   "$date": "2026-01-03T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-01-17T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-01-27T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 50,
+  "reject_reason": "member_id M9860 does not exist"
+ },
+ {
+  "loan_id": "L90074",
+  "member_id": "M9062",
+  "book_id": "B0924",
+  "issue_date": {
+   "$date": "2025-04-21T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-05-05T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-05-07T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 10,
+  "reject_reason": "member_id M9062 does not exist"
+ },
+ {
+  "loan_id": "L90075",
+  "member_id": "M9314",
+  "book_id": "B1359",
+  "issue_date": {
+   "$date": "2026-03-30T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-04-13T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-04-07T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "member_id M9314 does not exist"
+ },
+ {
+  "loan_id": "L90076",
+  "member_id": "M9055",
+  "book_id": "B1294",
+  "issue_date": {
+   "$date": "2025-12-13T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-12-27T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-01-05T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 45,
+  "reject_reason": "member_id M9055 does not exist"
+ },
+ {
+  "loan_id": "L90077",
+  "member_id": "M9186",
+  "book_id": "B0704",
+  "issue_date": {
+   "$date": "2025-05-02T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-05-16T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-05-11T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "member_id M9186 does not exist"
+ },
+ {
+  "loan_id": "L90078",
+  "member_id": "M9841",
+  "book_id": "B1021",
+  "issue_date": {
+   "$date": "2026-05-29T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-06-12T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-06-21T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 45,
+  "reject_reason": "member_id M9841 does not exist"
+ },
+ {
+  "loan_id": "L90079",
+  "member_id": "M9817",
+  "book_id": "B0142",
+  "issue_date": {
+   "$date": "2025-04-21T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-05-05T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-05-02T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "member_id M9817 does not exist"
+ },
+ {
+  "loan_id": "L90080",
+  "member_id": "M9171",
+  "book_id": "B1289",
+  "issue_date": {
+   "$date": "2025-08-01T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-08-15T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-08-15T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "member_id M9171 does not exist"
+ },
+ {
+  "loan_id": "L90081",
+  "member_id": "M9499",
+  "book_id": "B0144",
+  "issue_date": {
+   "$date": "2025-11-14T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-11-28T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-12-05T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 35,
+  "reject_reason": "member_id M9499 does not exist"
+ },
+ {
+  "loan_id": "L90082",
+  "member_id": "M9268",
+  "book_id": "B1044",
+  "issue_date": {
+   "$date": "2026-06-04T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-06-18T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-06-19T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 5,
+  "reject_reason": "member_id M9268 does not exist"
+ },
+ {
+  "loan_id": "L90083",
+  "member_id": "M9911",
+  "book_id": "B0897",
+  "issue_date": {
+   "$date": "2026-04-21T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-05-05T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-05-10T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 25,
+  "reject_reason": "member_id M9911 does not exist"
+ },
+ {
+  "loan_id": "L90084",
+  "member_id": "M9634",
+  "book_id": "B1317",
+  "issue_date": {
+   "$date": "2025-04-16T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-04-30T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-04-27T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "member_id M9634 does not exist"
+ },
+ {
+  "loan_id": "L90085",
+  "member_id": "M9201",
+  "book_id": "B1293",
+  "issue_date": {
+   "$date": "2025-03-18T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-04-01T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-04-13T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 60,
+  "reject_reason": "member_id M9201 does not exist"
+ },
+ {
+  "loan_id": "L90086",
+  "member_id": "M9009",
+  "book_id": "B0060",
+  "issue_date": {
+   "$date": "2025-10-14T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-10-28T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-11-07T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 50,
+  "reject_reason": "member_id M9009 does not exist"
+ },
+ {
+  "loan_id": "L90087",
+  "member_id": "M9700",
+  "book_id": "B1011",
+  "issue_date": {
+   "$date": "2026-04-12T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-04-26T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-04-18T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "member_id M9700 does not exist"
+ },
+ {
+  "loan_id": "L90088",
+  "member_id": "M9869",
+  "book_id": "B0562",
+  "issue_date": {
+   "$date": "2025-06-11T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-06-25T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-06-27T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 10,
+  "reject_reason": "member_id M9869 does not exist"
+ },
+ {
+  "loan_id": "L90089",
+  "member_id": "M9997",
+  "book_id": "B0301",
+  "issue_date": {
+   "$date": "2026-05-01T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-05-15T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-05-24T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 45,
+  "reject_reason": "member_id M9997 does not exist"
+ },
+ {
+  "loan_id": "L90090",
+  "member_id": "M9054",
+  "book_id": "B1164",
+  "issue_date": {
+   "$date": "2026-04-28T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-05-12T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-05-19T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 35,
+  "reject_reason": "member_id M9054 does not exist"
+ },
+ {
+  "loan_id": "L90091",
+  "member_id": "M9855",
+  "book_id": "B1088",
+  "issue_date": {
+   "$date": "2025-11-01T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-11-15T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-12-05T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 100,
+  "reject_reason": "member_id M9855 does not exist"
+ },
+ {
+  "loan_id": "L90092",
+  "member_id": "M9766",
+  "book_id": "B1108",
+  "issue_date": {
+   "$date": "2026-03-25T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-04-08T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-04-28T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 100,
+  "reject_reason": "member_id M9766 does not exist"
+ },
+ {
+  "loan_id": "L90093",
+  "member_id": "M9704",
+  "book_id": "B1200",
+  "issue_date": {
+   "$date": "2025-10-28T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-11-11T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-11-19T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 40,
+  "reject_reason": "member_id M9704 does not exist"
+ },
+ {
+  "loan_id": "L90094",
+  "member_id": "M9234",
+  "book_id": "B0069",
+  "issue_date": {
+   "$date": "2025-11-13T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-11-27T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-12-01T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 20,
+  "reject_reason": "member_id M9234 does not exist"
+ },
+ {
+  "loan_id": "L90095",
+  "member_id": "M9525",
+  "book_id": "B0174",
+  "issue_date": {
+   "$date": "2025-11-17T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-12-01T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-11-23T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "member_id M9525 does not exist"
+ },
+ {
+  "loan_id": "L90096",
+  "member_id": "M9680",
+  "book_id": "B1441",
+  "issue_date": {
+   "$date": "2025-11-25T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-12-09T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-11-28T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "member_id M9680 does not exist"
+ },
+ {
+  "loan_id": "L90097",
+  "member_id": "M9167",
+  "book_id": "B0911",
+  "issue_date": {
+   "$date": "2025-03-02T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-03-16T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-03-21T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 25,
+  "reject_reason": "member_id M9167 does not exist"
+ },
+ {
+  "loan_id": "L90098",
+  "member_id": "M9813",
+  "book_id": "B0949",
+  "issue_date": {
+   "$date": "2026-02-27T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-03-13T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-03-02T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "member_id M9813 does not exist"
+ },
+ {
+  "loan_id": "L90099",
+  "member_id": "M9879",
+  "book_id": "B0540",
+  "issue_date": {
+   "$date": "2025-10-19T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-11-02T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-11-21T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 95,
+  "reject_reason": "member_id M9879 does not exist"
+ },
+ {
+  "loan_id": "L90100",
+  "member_id": "M9631",
+  "book_id": "B0751",
+  "issue_date": {
+   "$date": "2025-03-27T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-04-10T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-04-01T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "member_id M9631 does not exist"
+ },
+ {
+  "loan_id": "L90101",
+  "member_id": "M9979",
+  "book_id": "B1482",
+  "issue_date": {
+   "$date": "2025-05-31T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-06-14T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-06-02T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "member_id M9979 does not exist"
+ },
+ {
+  "loan_id": "L90102",
+  "member_id": "M9736",
+  "book_id": "B0865",
+  "issue_date": {
+   "$date": "2025-08-20T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-09-03T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-09-16T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 65,
+  "reject_reason": "member_id M9736 does not exist"
+ },
+ {
+  "loan_id": "L90103",
+  "member_id": "M9900",
+  "book_id": "B1407",
+  "issue_date": {
+   "$date": "2026-04-03T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-04-17T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-04-20T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 15,
+  "reject_reason": "member_id M9900 does not exist"
+ },
+ {
+  "loan_id": "L90104",
+  "member_id": "M9377",
+  "book_id": "B0386",
+  "issue_date": {
+   "$date": "2025-03-08T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-03-22T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-03-27T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 25,
+  "reject_reason": "member_id M9377 does not exist"
+ },
+ {
+  "loan_id": "L90105",
+  "member_id": "M9905",
+  "book_id": "B0721",
+  "issue_date": {
+   "$date": "2025-03-19T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-04-02T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-04-07T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 25,
+  "reject_reason": "member_id M9905 does not exist"
+ },
+ {
+  "loan_id": "L90106",
+  "member_id": "M9376",
+  "book_id": "B0634",
+  "issue_date": {
+   "$date": "2026-03-09T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-03-23T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-04-08T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 80,
+  "reject_reason": "member_id M9376 does not exist"
+ },
+ {
+  "loan_id": "L90107",
+  "member_id": "M9231",
+  "book_id": "B1248",
+  "issue_date": {
+   "$date": "2026-06-22T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-07-06T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-07-26T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 100,
+  "reject_reason": "member_id M9231 does not exist"
+ },
+ {
+  "loan_id": "L90108",
+  "member_id": "M9390",
+  "book_id": "B0494",
+  "issue_date": {
+   "$date": "2025-10-25T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-11-08T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-11-06T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "member_id M9390 does not exist"
+ },
+ {
+  "loan_id": "L90109",
+  "member_id": "M9666",
+  "book_id": "B0022",
+  "issue_date": {
+   "$date": "2026-06-07T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-06-21T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-06-26T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 25,
+  "reject_reason": "member_id M9666 does not exist"
+ },
+ {
+  "loan_id": "L90110",
+  "member_id": "M9230",
+  "book_id": "B0594",
+  "issue_date": {
+   "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-01-27T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-02-08T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 60,
+  "reject_reason": "member_id M9230 does not exist"
+ },
+ {
+  "loan_id": "L90111",
+  "member_id": "M9081",
+  "book_id": "B1083",
+  "issue_date": {
+   "$date": "2025-05-28T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-06-11T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-06-27T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 80,
+  "reject_reason": "member_id M9081 does not exist"
+ },
+ {
+  "loan_id": "L90112",
+  "member_id": "M9355",
+  "book_id": "B0834",
+  "issue_date": {
+   "$date": "2025-04-30T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-05-14T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-06-04T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 105,
+  "reject_reason": "member_id M9355 does not exist"
+ },
+ {
+  "loan_id": "L90113",
+  "member_id": "M9975",
+  "book_id": "B1356",
+  "issue_date": {
+   "$date": "2026-03-28T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-04-11T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-04-07T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "member_id M9975 does not exist"
+ },
+ {
+  "loan_id": "L90114",
+  "member_id": "M9741",
+  "book_id": "B0203",
+  "issue_date": {
+   "$date": "2026-04-22T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-05-06T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-05-24T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 90,
+  "reject_reason": "member_id M9741 does not exist"
+ },
+ {
+  "loan_id": "L90115",
+  "member_id": "M9817",
+  "book_id": "B0830",
+  "issue_date": {
+   "$date": "2025-11-06T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-11-20T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-12-02T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 60,
+  "reject_reason": "member_id M9817 does not exist"
+ },
+ {
+  "loan_id": "L90116",
+  "member_id": "M9804",
+  "book_id": "B0719",
+  "issue_date": {
+   "$date": "2025-11-09T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-11-23T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-12-04T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 55,
+  "reject_reason": "member_id M9804 does not exist"
+ },
+ {
+  "loan_id": "L90117",
+  "member_id": "M9473",
+  "book_id": "B0331",
+  "issue_date": {
+   "$date": "2025-03-05T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-03-19T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-03-19T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "member_id M9473 does not exist"
+ },
+ {
+  "loan_id": "L90118",
+  "member_id": "M9657",
+  "book_id": "B1264",
+  "issue_date": {
+   "$date": "2026-01-25T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-02-08T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-02-23T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 75,
+  "reject_reason": "member_id M9657 does not exist"
+ },
+ {
+  "loan_id": "L90119",
+  "member_id": "M9926",
+  "book_id": "B1012",
+  "issue_date": {
+   "$date": "2025-02-15T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-03-01T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-03-04T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 15,
+  "reject_reason": "member_id M9926 does not exist"
+ },
+ {
+  "loan_id": "L90120",
+  "member_id": "M9241",
+  "book_id": "B0407",
+  "issue_date": {
+   "$date": "2025-11-22T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-12-06T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-11-30T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "member_id M9241 does not exist"
+ },
+ {
+  "loan_id": "L90121",
+  "member_id": "M0667",
+  "book_id": "B9466",
+  "issue_date": {
+   "$date": "2026-05-13T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-05-27T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-05-18T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "book_id B9466 does not exist"
+ },
+ {
+  "loan_id": "L90122",
+  "member_id": "M1464",
+  "book_id": "B9971",
+  "issue_date": {
+   "$date": "2026-05-21T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-06-04T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-05-25T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "book_id B9971 does not exist"
+ },
+ {
+  "loan_id": "L90123",
+  "member_id": "M1963",
+  "book_id": "B9044",
+  "issue_date": {
+   "$date": "2025-01-24T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-02-07T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-02-09T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 10,
+  "reject_reason": "book_id B9044 does not exist"
+ },
+ {
+  "loan_id": "L90124",
+  "member_id": "M1765",
+  "book_id": "B9971",
+  "issue_date": {
+   "$date": "2026-04-03T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-04-17T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-05-08T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 105,
+  "reject_reason": "book_id B9971 does not exist"
+ },
+ {
+  "loan_id": "L90125",
+  "member_id": "M0086",
+  "book_id": "B9227",
+  "issue_date": {
+   "$date": "2025-08-01T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-08-15T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-08-03T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "book_id B9227 does not exist"
+ },
+ {
+  "loan_id": "L90126",
+  "member_id": "M1046",
+  "book_id": "B9569",
+  "issue_date": {
+   "$date": "2025-03-31T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-04-14T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-04-16T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 10,
+  "reject_reason": "book_id B9569 does not exist"
+ },
+ {
+  "loan_id": "L90127",
+  "member_id": "M1085",
+  "book_id": "B9731",
+  "issue_date": {
+   "$date": "2025-12-26T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-01-09T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-01-04T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "book_id B9731 does not exist"
+ },
+ {
+  "loan_id": "L90128",
+  "member_id": "M0591",
+  "book_id": "B9548",
+  "issue_date": {
+   "$date": "2025-02-17T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-03-03T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-02-28T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "book_id B9548 does not exist"
+ },
+ {
+  "loan_id": "L90129",
+  "member_id": "M1114",
+  "book_id": "B9346",
+  "issue_date": {
+   "$date": "2025-08-09T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-08-23T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-08-30T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 35,
+  "reject_reason": "book_id B9346 does not exist"
+ },
+ {
+  "loan_id": "L90130",
+  "member_id": "M1324",
+  "book_id": "B9461",
+  "issue_date": {
+   "$date": "2025-04-16T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-04-30T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-04-25T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "book_id B9461 does not exist"
+ },
+ {
+  "loan_id": "L90131",
+  "member_id": "M0470",
+  "book_id": "B9452",
+  "issue_date": {
+   "$date": "2026-01-29T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-02-12T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-02-07T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "book_id B9452 does not exist"
+ },
+ {
+  "loan_id": "L90132",
+  "member_id": "M0326",
+  "book_id": "B9131",
+  "issue_date": {
+   "$date": "2026-04-01T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-04-15T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-05-04T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 95,
+  "reject_reason": "book_id B9131 does not exist"
+ },
+ {
+  "loan_id": "L90133",
+  "member_id": "M1513",
+  "book_id": "B9671",
+  "issue_date": {
+   "$date": "2025-11-19T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-12-03T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-12-11T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 40,
+  "reject_reason": "book_id B9671 does not exist"
+ },
+ {
+  "loan_id": "L90134",
+  "member_id": "M0383",
+  "book_id": "B9995",
+  "issue_date": {
+   "$date": "2025-01-24T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-02-07T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-02-16T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 45,
+  "reject_reason": "book_id B9995 does not exist"
+ },
+ {
+  "loan_id": "L90135",
+  "member_id": "M1902",
+  "book_id": "B9426",
+  "issue_date": {
+   "$date": "2026-05-12T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-05-26T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-06-12T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 85,
+  "reject_reason": "book_id B9426 does not exist"
+ },
+ {
+  "loan_id": "L90136",
+  "member_id": "M1283",
+  "book_id": "B9003",
+  "issue_date": {
+   "$date": "2025-10-23T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-11-06T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-11-04T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "book_id B9003 does not exist"
+ },
+ {
+  "loan_id": "L90137",
+  "member_id": "M1290",
+  "book_id": "B9787",
+  "issue_date": {
+   "$date": "2025-04-12T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-04-26T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-04-21T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "book_id B9787 does not exist"
+ },
+ {
+  "loan_id": "L90138",
+  "member_id": "M1790",
+  "book_id": "B9209",
+  "issue_date": {
+   "$date": "2025-09-01T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-09-15T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-09-03T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "book_id B9209 does not exist"
+ },
+ {
+  "loan_id": "L90139",
+  "member_id": "M1272",
+  "book_id": "B9219",
+  "issue_date": {
+   "$date": "2026-04-09T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-04-23T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-04-12T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "book_id B9219 does not exist"
+ },
+ {
+  "loan_id": "L90140",
+  "member_id": "M0669",
+  "book_id": "B9193",
+  "issue_date": {
+   "$date": "2026-06-18T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-07-02T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-07-03T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 5,
+  "reject_reason": "book_id B9193 does not exist"
+ },
+ {
+  "loan_id": "L90141",
+  "member_id": "M1812",
+  "book_id": "B9833",
+  "issue_date": {
+   "$date": "2026-03-13T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-03-27T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-04-14T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 90,
+  "reject_reason": "book_id B9833 does not exist"
+ },
+ {
+  "loan_id": "L90142",
+  "member_id": "M0037",
+  "book_id": "B9385",
+  "issue_date": {
+   "$date": "2025-09-11T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-09-25T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-10-02T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 35,
+  "reject_reason": "book_id B9385 does not exist"
+ },
+ {
+  "loan_id": "L90143",
+  "member_id": "M0647",
+  "book_id": "B9880",
+  "issue_date": {
+   "$date": "2025-08-12T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-08-26T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-09-03T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 40,
+  "reject_reason": "book_id B9880 does not exist"
+ },
+ {
+  "loan_id": "L90144",
+  "member_id": "M0118",
+  "book_id": "B9798",
+  "issue_date": {
+   "$date": "2025-09-02T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-09-16T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-09-08T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "book_id B9798 does not exist"
+ },
+ {
+  "loan_id": "L90145",
+  "member_id": "M1716",
+  "book_id": "B9027",
+  "issue_date": {
+   "$date": "2026-05-12T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-05-26T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-06-09T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 70,
+  "reject_reason": "book_id B9027 does not exist"
+ },
+ {
+  "loan_id": "L90146",
+  "member_id": "M1416",
+  "book_id": "B9433",
+  "issue_date": {
+   "$date": "2025-09-03T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-09-17T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-09-19T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 10,
+  "reject_reason": "book_id B9433 does not exist"
+ },
+ {
+  "loan_id": "L90147",
+  "member_id": "M0531",
+  "book_id": "B9198",
+  "issue_date": {
+   "$date": "2025-06-23T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-07-07T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-06-29T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "book_id B9198 does not exist"
+ },
+ {
+  "loan_id": "L90148",
+  "member_id": "M0706",
+  "book_id": "B9353",
+  "issue_date": {
+   "$date": "2025-06-27T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-07-11T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-07-10T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "book_id B9353 does not exist"
+ },
+ {
+  "loan_id": "L90149",
+  "member_id": "M1173",
+  "book_id": "B9591",
+  "issue_date": {
+   "$date": "2025-03-20T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-04-03T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-04-07T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 20,
+  "reject_reason": "book_id B9591 does not exist"
+ },
+ {
+  "loan_id": "L90150",
+  "member_id": "M1053",
+  "book_id": "B9577",
+  "issue_date": {
+   "$date": "2025-02-16T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-03-02T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-02-24T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "book_id B9577 does not exist"
+ },
+ {
+  "loan_id": "L90151",
+  "member_id": "M1756",
+  "book_id": "B9642",
+  "issue_date": {
+   "$date": "2025-05-09T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-05-23T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-05-25T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 10,
+  "reject_reason": "book_id B9642 does not exist"
+ },
+ {
+  "loan_id": "L90152",
+  "member_id": "M0971",
+  "book_id": "B9606",
+  "issue_date": {
+   "$date": "2025-02-22T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-03-08T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-03-01T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "book_id B9606 does not exist"
+ },
+ {
+  "loan_id": "L90153",
+  "member_id": "M1894",
+  "book_id": "B9619",
+  "issue_date": {
+   "$date": "2025-06-01T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-06-15T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-06-30T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 75,
+  "reject_reason": "book_id B9619 does not exist"
+ },
+ {
+  "loan_id": "L90154",
+  "member_id": "M1331",
+  "book_id": "B9028",
+  "issue_date": {
+   "$date": "2026-03-25T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-04-08T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-04-01T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "book_id B9028 does not exist"
+ },
+ {
+  "loan_id": "L90155",
+  "member_id": "M1244",
+  "book_id": "B9802",
+  "issue_date": {
+   "$date": "2026-05-07T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-05-21T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-05-30T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 45,
+  "reject_reason": "book_id B9802 does not exist"
+ },
+ {
+  "loan_id": "L90156",
+  "member_id": "M0728",
+  "book_id": "B9392",
+  "issue_date": {
+   "$date": "2025-09-27T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-10-11T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-10-07T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "book_id B9392 does not exist"
+ },
+ {
+  "loan_id": "L90157",
+  "member_id": "M1743",
+  "book_id": "B9448",
+  "issue_date": {
+   "$date": "2026-03-17T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-03-31T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-03-21T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "book_id B9448 does not exist"
+ },
+ {
+  "loan_id": "L90158",
+  "member_id": "M1773",
+  "book_id": "B9654",
+  "issue_date": {
+   "$date": "2025-05-02T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-05-16T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-05-04T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "book_id B9654 does not exist"
+ },
+ {
+  "loan_id": "L90159",
+  "member_id": "M0064",
+  "book_id": "B9879",
+  "issue_date": {
+   "$date": "2025-12-28T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-01-11T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-01-08T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "book_id B9879 does not exist"
+ },
+ {
+  "loan_id": "L90160",
+  "member_id": "M0795",
+  "book_id": "B9014",
+  "issue_date": {
+   "$date": "2025-01-05T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-01-19T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-01-13T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "book_id B9014 does not exist"
+ },
+ {
+  "loan_id": "L90161",
+  "member_id": "M0734",
+  "book_id": "B9139",
+  "issue_date": {
+   "$date": "2026-06-22T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-07-06T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-07-03T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "book_id B9139 does not exist"
+ },
+ {
+  "loan_id": "L90162",
+  "member_id": "M0138",
+  "book_id": "B9225",
+  "issue_date": {
+   "$date": "2025-09-23T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-10-07T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-10-28T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 105,
+  "reject_reason": "book_id B9225 does not exist"
+ },
+ {
+  "loan_id": "L90163",
+  "member_id": "M0808",
+  "book_id": "B9767",
+  "issue_date": {
+   "$date": "2025-02-27T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-03-13T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-03-16T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 15,
+  "reject_reason": "book_id B9767 does not exist"
+ },
+ {
+  "loan_id": "L90164",
+  "member_id": "M0931",
+  "book_id": "B9103",
+  "issue_date": {
+   "$date": "2026-04-02T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-04-16T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-04-12T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "book_id B9103 does not exist"
+ },
+ {
+  "loan_id": "L90165",
+  "member_id": "M1552",
+  "book_id": "B9900",
+  "issue_date": {
+   "$date": "2026-04-16T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-04-30T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-04-29T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "book_id B9900 does not exist"
+ },
+ {
+  "loan_id": "L90166",
+  "member_id": "M0389",
+  "book_id": "B9468",
+  "issue_date": {
+   "$date": "2025-10-04T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-10-18T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-10-13T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "book_id B9468 does not exist"
+ },
+ {
+  "loan_id": "L90167",
+  "member_id": "M0893",
+  "book_id": "B9786",
+  "issue_date": {
+   "$date": "2025-07-29T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-08-12T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-08-06T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "book_id B9786 does not exist"
+ },
+ {
+  "loan_id": "L90168",
+  "member_id": "M0476",
+  "book_id": "B9338",
+  "issue_date": {
+   "$date": "2025-02-09T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-02-23T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-02-12T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "book_id B9338 does not exist"
+ },
+ {
+  "loan_id": "L90169",
+  "member_id": "M0443",
+  "book_id": "B9046",
+  "issue_date": {
+   "$date": "2026-03-16T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-03-30T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-03-23T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "book_id B9046 does not exist"
+ },
+ {
+  "loan_id": "L90170",
+  "member_id": "M1349",
+  "book_id": "B9900",
+  "issue_date": {
+   "$date": "2025-11-11T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-11-25T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-11-18T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "book_id B9900 does not exist"
+ },
+ {
+  "loan_id": "L90171",
+  "member_id": "M1399",
+  "book_id": "B9539",
+  "issue_date": {
+   "$date": "2025-03-24T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-04-07T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-04-01T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "book_id B9539 does not exist"
+ },
+ {
+  "loan_id": "L90172",
+  "member_id": "M1414",
+  "book_id": "B9101",
+  "issue_date": {
+   "$date": "2025-01-15T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-01-29T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-01-17T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "book_id B9101 does not exist"
+ },
+ {
+  "loan_id": "L90173",
+  "member_id": "M1828",
+  "book_id": "B9016",
+  "issue_date": {
+   "$date": "2026-02-11T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-02-25T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-02-14T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "book_id B9016 does not exist"
+ },
+ {
+  "loan_id": "L90174",
+  "member_id": "M1394",
+  "book_id": "B9328",
+  "issue_date": {
+   "$date": "2025-12-07T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-12-21T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-01-06T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 80,
+  "reject_reason": "book_id B9328 does not exist"
+ },
+ {
+  "loan_id": "L90175",
+  "member_id": "M0269",
+  "book_id": "B9250",
+  "issue_date": {
+   "$date": "2026-05-14T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-05-28T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-05-28T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "book_id B9250 does not exist"
+ },
+ {
+  "loan_id": "L90176",
+  "member_id": "M1585",
+  "book_id": "B9338",
+  "issue_date": {
+   "$date": "2025-06-09T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-06-23T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-06-27T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 20,
+  "reject_reason": "book_id B9338 does not exist"
+ },
+ {
+  "loan_id": "L90177",
+  "member_id": "M0995",
+  "book_id": "B9138",
+  "issue_date": {
+   "$date": "2025-09-14T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-09-28T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-10-01T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 15,
+  "reject_reason": "book_id B9138 does not exist"
+ },
+ {
+  "loan_id": "L90178",
+  "member_id": "M0869",
+  "book_id": "B9888",
+  "issue_date": {
+   "$date": "2026-02-16T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-03-02T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-03-23T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 105,
+  "reject_reason": "book_id B9888 does not exist"
+ },
+ {
+  "loan_id": "L90179",
+  "member_id": "M1243",
+  "book_id": "B9106",
+  "issue_date": {
+   "$date": "2025-05-31T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-06-14T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-06-12T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "book_id B9106 does not exist"
+ },
+ {
+  "loan_id": "L90180",
+  "member_id": "M0214",
+  "book_id": "B9444",
+  "issue_date": {
+   "$date": "2026-02-13T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-02-27T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-03-18T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 95,
+  "reject_reason": "book_id B9444 does not exist"
+ },
+ {
+  "loan_id": "L90181",
+  "member_id": "M1086",
+  "book_id": "B9983",
+  "issue_date": {
+   "$date": "2026-01-15T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-01-29T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-01-30T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 5,
+  "reject_reason": "book_id B9983 does not exist"
+ },
+ {
+  "loan_id": "L90182",
+  "member_id": "M0205",
+  "book_id": "B9974",
+  "issue_date": {
+   "$date": "2025-10-17T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-10-31T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-11-19T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 95,
+  "reject_reason": "book_id B9974 does not exist"
+ },
+ {
+  "loan_id": "L90183",
+  "member_id": "M1651",
+  "book_id": "B9181",
+  "issue_date": {
+   "$date": "2025-03-30T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-04-13T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-04-30T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 85,
+  "reject_reason": "book_id B9181 does not exist"
+ },
+ {
+  "loan_id": "L90184",
+  "member_id": "M0300",
+  "book_id": "B9131",
+  "issue_date": {
+   "$date": "2026-06-23T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-07-07T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-07-05T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "book_id B9131 does not exist"
+ },
+ {
+  "loan_id": "L90185",
+  "member_id": "M0885",
+  "book_id": "B9972",
+  "issue_date": {
+   "$date": "2026-02-15T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-03-01T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-02-19T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "book_id B9972 does not exist"
+ },
+ {
+  "loan_id": "L90186",
+  "member_id": "M0732",
+  "book_id": "B9590",
+  "issue_date": {
+   "$date": "2026-02-13T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-02-27T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-03-04T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 25,
+  "reject_reason": "book_id B9590 does not exist"
+ },
+ {
+  "loan_id": "L90187",
+  "member_id": "M0163",
+  "book_id": "B9417",
+  "issue_date": {
+   "$date": "2025-01-09T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-01-23T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-02-08T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 80,
+  "reject_reason": "book_id B9417 does not exist"
+ },
+ {
+  "loan_id": "L90188",
+  "member_id": "M1352",
+  "book_id": "B9365",
+  "issue_date": {
+   "$date": "2025-09-22T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-10-06T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-10-24T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 90,
+  "reject_reason": "book_id B9365 does not exist"
+ },
+ {
+  "loan_id": "L90189",
+  "member_id": "M0483",
+  "book_id": "B9135",
+  "issue_date": {
+   "$date": "2026-03-04T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-03-18T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-03-18T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "book_id B9135 does not exist"
+ },
+ {
+  "loan_id": "L90190",
+  "member_id": "M0682",
+  "book_id": "B9161",
+  "issue_date": {
+   "$date": "2026-03-22T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-04-05T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-04-22T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 85,
+  "reject_reason": "book_id B9161 does not exist"
+ },
+ {
+  "loan_id": "L90191",
+  "member_id": "M1355",
+  "book_id": "B9106",
+  "issue_date": {
+   "$date": "2025-07-21T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-08-04T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-08-05T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 5,
+  "reject_reason": "book_id B9106 does not exist"
+ },
+ {
+  "loan_id": "L90192",
+  "member_id": "M1608",
+  "book_id": "B9812",
+  "issue_date": {
+   "$date": "2025-02-08T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-02-22T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-02-19T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "book_id B9812 does not exist"
+ },
+ {
+  "loan_id": "L90193",
+  "member_id": "M0183",
+  "book_id": "B9112",
+  "issue_date": {
+   "$date": "2026-01-11T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-01-25T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-02-09T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 75,
+  "reject_reason": "book_id B9112 does not exist"
+ },
+ {
+  "loan_id": "L90194",
+  "member_id": "M1205",
+  "book_id": "B9975",
+  "issue_date": {
+   "$date": "2025-10-12T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-10-26T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-10-20T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "book_id B9975 does not exist"
+ },
+ {
+  "loan_id": "L90195",
+  "member_id": "M1031",
+  "book_id": "B9587",
+  "issue_date": {
+   "$date": "2026-01-22T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-02-05T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-02-02T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "book_id B9587 does not exist"
+ },
+ {
+  "loan_id": "L90196",
+  "member_id": "M0245",
+  "book_id": "B9540",
+  "issue_date": {
+   "$date": "2025-10-17T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-10-31T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-11-10T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 50,
+  "reject_reason": "book_id B9540 does not exist"
+ },
+ {
+  "loan_id": "L90197",
+  "member_id": "M0529",
+  "book_id": "B9741",
+  "issue_date": {
+   "$date": "2026-04-15T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-04-29T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-04-18T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "book_id B9741 does not exist"
+ },
+ {
+  "loan_id": "L90198",
+  "member_id": "M0078",
+  "book_id": "B9428",
+  "issue_date": {
+   "$date": "2025-07-03T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-07-17T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-08-05T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 95,
+  "reject_reason": "book_id B9428 does not exist"
+ },
+ {
+  "loan_id": "L90199",
+  "member_id": "M0801",
+  "book_id": "B9319",
+  "issue_date": {
+   "$date": "2026-04-13T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-04-27T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-04-29T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 10,
+  "reject_reason": "book_id B9319 does not exist"
+ },
+ {
+  "loan_id": "L90200",
+  "member_id": "M1735",
+  "book_id": "B9752",
+  "issue_date": {
+   "$date": "2025-07-19T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-08-02T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-08-12T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 50,
+  "reject_reason": "book_id B9752 does not exist"
+ },
+ {
+  "loan_id": "L90201",
+  "member_id": "M0045",
+  "book_id": "B9277",
+  "issue_date": {
+   "$date": "2025-02-17T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-03-03T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-03-02T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "book_id B9277 does not exist"
+ },
+ {
+  "loan_id": "L90202",
+  "member_id": "M0947",
+  "book_id": "B9486",
+  "issue_date": {
+   "$date": "2026-05-08T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-05-22T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-05-23T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 5,
+  "reject_reason": "book_id B9486 does not exist"
+ },
+ {
+  "loan_id": "L90203",
+  "member_id": "M1328",
+  "book_id": "B9085",
+  "issue_date": {
+   "$date": "2025-04-15T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-04-29T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-05-01T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 10,
+  "reject_reason": "book_id B9085 does not exist"
+ },
+ {
+  "loan_id": "L90204",
+  "member_id": "M1257",
+  "book_id": "B9198",
+  "issue_date": {
+   "$date": "2025-12-30T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-01-05T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "book_id B9198 does not exist"
+ },
+ {
+  "loan_id": "L90205",
+  "member_id": "M0613",
+  "book_id": "B9233",
+  "issue_date": {
+   "$date": "2025-06-06T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-06-20T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-06-25T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 25,
+  "reject_reason": "book_id B9233 does not exist"
+ },
+ {
+  "loan_id": "L90206",
+  "member_id": "M0324",
+  "book_id": "B9284",
+  "issue_date": {
+   "$date": "2026-04-12T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-04-26T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-04-26T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "book_id B9284 does not exist"
+ },
+ {
+  "loan_id": "L90207",
+  "member_id": "M0483",
+  "book_id": "B9086",
+  "issue_date": {
+   "$date": "2025-04-02T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-04-16T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-04-30T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 70,
+  "reject_reason": "book_id B9086 does not exist"
+ },
+ {
+  "loan_id": "L90208",
+  "member_id": "M0648",
+  "book_id": "B9531",
+  "issue_date": {
+   "$date": "2025-04-24T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-05-08T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-05-23T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 75,
+  "reject_reason": "book_id B9531 does not exist"
+ },
+ {
+  "loan_id": "L90209",
+  "member_id": "M1380",
+  "book_id": "B9111",
+  "issue_date": {
+   "$date": "2025-01-12T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-01-26T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-02-12T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 85,
+  "reject_reason": "book_id B9111 does not exist"
+ },
+ {
+  "loan_id": "L90210",
+  "member_id": "M1888",
+  "book_id": "B9163",
+  "issue_date": {
+   "$date": "2025-04-17T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-05-01T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-05-10T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 45,
+  "reject_reason": "book_id B9163 does not exist"
+ },
+ {
+  "loan_id": "L90211",
+  "member_id": "M0586",
+  "book_id": "B9614",
+  "issue_date": {
+   "$date": "2026-03-27T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-04-10T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-04-28T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 90,
+  "reject_reason": "book_id B9614 does not exist"
+ },
+ {
+  "loan_id": "L90212",
+  "member_id": "M1164",
+  "book_id": "B9101",
+  "issue_date": {
+   "$date": "2025-10-23T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-11-06T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-11-08T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 10,
+  "reject_reason": "book_id B9101 does not exist"
+ },
+ {
+  "loan_id": "L90213",
+  "member_id": "M0743",
+  "book_id": "B9717",
+  "issue_date": {
+   "$date": "2025-09-13T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-09-27T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-10-07T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 50,
+  "reject_reason": "book_id B9717 does not exist"
+ },
+ {
+  "loan_id": "L90214",
+  "member_id": "M1758",
+  "book_id": "B9805",
+  "issue_date": {
+   "$date": "2025-03-07T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-03-21T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-03-18T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "book_id B9805 does not exist"
+ },
+ {
+  "loan_id": "L90215",
+  "member_id": "M1903",
+  "book_id": "B9721",
+  "issue_date": {
+   "$date": "2026-05-23T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-06-06T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-06-03T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "book_id B9721 does not exist"
+ },
+ {
+  "loan_id": "L90216",
+  "member_id": "M1997",
+  "book_id": "B9385",
+  "issue_date": {
+   "$date": "2026-04-03T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-04-17T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-04-28T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 55,
+  "reject_reason": "book_id B9385 does not exist"
+ },
+ {
+  "loan_id": "L90217",
+  "member_id": "M1200",
+  "book_id": "B9777",
+  "issue_date": {
+   "$date": "2025-12-12T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-12-26T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-01-06T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 55,
+  "reject_reason": "book_id B9777 does not exist"
+ },
+ {
+  "loan_id": "L90218",
+  "member_id": "M1795",
+  "book_id": "B9554",
+  "issue_date": {
+   "$date": "2025-09-07T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-09-21T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-10-05T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 70,
+  "reject_reason": "book_id B9554 does not exist"
+ },
+ {
+  "loan_id": "L90219",
+  "member_id": "M1186",
+  "book_id": "B9982",
+  "issue_date": {
+   "$date": "2025-08-25T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-09-08T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-09-19T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 55,
+  "reject_reason": "book_id B9982 does not exist"
+ },
+ {
+  "loan_id": "L90220",
+  "member_id": "M0633",
+  "book_id": "B9411",
+  "issue_date": {
+   "$date": "2025-10-04T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-10-18T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-11-06T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 95,
+  "reject_reason": "book_id B9411 does not exist"
+ },
+ {
+  "loan_id": "L90221",
+  "member_id": "M0479",
+  "book_id": "B9915",
+  "issue_date": {
+   "$date": "2025-08-17T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-08-31T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-09-09T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 45,
+  "reject_reason": "book_id B9915 does not exist"
+ },
+ {
+  "loan_id": "L90222",
+  "member_id": "M1867",
+  "book_id": "B9052",
+  "issue_date": {
+   "$date": "2025-12-31T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-01-03T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "book_id B9052 does not exist"
+ },
+ {
+  "loan_id": "L90223",
+  "member_id": "M1897",
+  "book_id": "B9387",
+  "issue_date": {
+   "$date": "2025-01-01T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-01-15T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-01-24T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 45,
+  "reject_reason": "book_id B9387 does not exist"
+ },
+ {
+  "loan_id": "L90224",
+  "member_id": "M0246",
+  "book_id": "B9185",
+  "issue_date": {
+   "$date": "2026-02-04T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-02-18T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-02-17T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "book_id B9185 does not exist"
+ },
+ {
+  "loan_id": "L90225",
+  "member_id": "M1135",
+  "book_id": "B9332",
+  "issue_date": {
+   "$date": "2026-05-23T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-06-06T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-06-06T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "book_id B9332 does not exist"
+ },
+ {
+  "loan_id": "L90226",
+  "member_id": "M0082",
+  "book_id": "B9868",
+  "issue_date": {
+   "$date": "2025-08-03T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-08-17T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-08-18T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 5,
+  "reject_reason": "book_id B9868 does not exist"
+ },
+ {
+  "loan_id": "L90227",
+  "member_id": "M0870",
+  "book_id": "B9219",
+  "issue_date": {
+   "$date": "2026-03-08T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-03-22T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-03-27T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 25,
+  "reject_reason": "book_id B9219 does not exist"
+ },
+ {
+  "loan_id": "L90228",
+  "member_id": "M1669",
+  "book_id": "B9427",
+  "issue_date": {
+   "$date": "2025-09-24T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-10-08T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-10-12T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 20,
+  "reject_reason": "book_id B9427 does not exist"
+ },
+ {
+  "loan_id": "L90229",
+  "member_id": "M1828",
+  "book_id": "B9815",
+  "issue_date": {
+   "$date": "2025-09-25T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-10-09T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-10-19T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 50,
+  "reject_reason": "book_id B9815 does not exist"
+ },
+ {
+  "loan_id": "L90230",
+  "member_id": "M1528",
+  "book_id": "B9746",
+  "issue_date": {
+   "$date": "2025-09-07T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-09-21T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-09-10T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "book_id B9746 does not exist"
+ },
+ {
+  "loan_id": "L90231",
+  "member_id": "M0144",
+  "book_id": "B9073",
+  "issue_date": {
+   "$date": "2025-10-04T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-10-18T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-10-11T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "book_id B9073 does not exist"
+ },
+ {
+  "loan_id": "L90232",
+  "member_id": "M1739",
+  "book_id": "B9864",
+  "issue_date": {
+   "$date": "2025-07-18T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-08-01T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-08-10T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 45,
+  "reject_reason": "book_id B9864 does not exist"
+ },
+ {
+  "loan_id": "L90233",
+  "member_id": "M0245",
+  "book_id": "B9211",
+  "issue_date": {
+   "$date": "2025-05-17T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-05-31T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-06-08T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 40,
+  "reject_reason": "book_id B9211 does not exist"
+ },
+ {
+  "loan_id": "L90234",
+  "member_id": "M1004",
+  "book_id": "B9679",
+  "issue_date": {
+   "$date": "2026-01-12T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-01-26T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-02-02T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 35,
+  "reject_reason": "book_id B9679 does not exist"
+ },
+ {
+  "loan_id": "L90235",
+  "member_id": "M0782",
+  "book_id": "B9531",
+  "issue_date": {
+   "$date": "2025-05-25T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-06-08T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-06-13T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 25,
+  "reject_reason": "book_id B9531 does not exist"
+ },
+ {
+  "loan_id": "L90236",
+  "member_id": "M0373",
+  "book_id": "B9098",
+  "issue_date": {
+   "$date": "2025-06-11T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-06-25T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-07-13T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 90,
+  "reject_reason": "book_id B9098 does not exist"
+ },
+ {
+  "loan_id": "L90237",
+  "member_id": "M1311",
+  "book_id": "B9957",
+  "issue_date": {
+   "$date": "2025-07-22T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-08-05T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-08-24T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 95,
+  "reject_reason": "book_id B9957 does not exist"
+ },
+ {
+  "loan_id": "L90238",
+  "member_id": "M1133",
+  "book_id": "B9849",
+  "issue_date": {
+   "$date": "2025-01-26T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-02-09T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-01-30T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "book_id B9849 does not exist"
+ },
+ {
+  "loan_id": "L90239",
+  "member_id": "M1394",
+  "book_id": "B9531",
+  "issue_date": {
+   "$date": "2025-03-09T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-03-23T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-03-24T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 5,
+  "reject_reason": "book_id B9531 does not exist"
+ },
+ {
+  "loan_id": "L90240",
+  "member_id": "M1254",
+  "book_id": "B9276",
+  "issue_date": {
+   "$date": "2026-05-28T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-06-11T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-06-20T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 45,
+  "reject_reason": "book_id B9276 does not exist"
+ },
+ {
+  "loan_id": "L90241",
+  "member_id": "M0498",
+  "book_id": "B0907",
+  "issue_date": {
+   "$date": "2025-02-19T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-03-05T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-02-02T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90242",
+  "member_id": "M0207",
+  "book_id": "B0065",
+  "issue_date": {
+   "$date": "2025-07-28T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-08-11T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-07-13T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 40,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90243",
+  "member_id": "M1391",
+  "book_id": "B0940",
+  "issue_date": {
+   "$date": "2026-03-24T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-04-07T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-03-07T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 30,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90244",
+  "member_id": "M1880",
+  "book_id": "B0135",
+  "issue_date": {
+   "$date": "2026-04-08T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-04-22T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-03-13T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90245",
+  "member_id": "M0532",
+  "book_id": "B1296",
+  "issue_date": {
+   "$date": "2025-07-14T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-07-28T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-06-17T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90246",
+  "member_id": "M1446",
+  "book_id": "B0888",
+  "issue_date": {
+   "$date": "2026-01-11T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-01-25T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-12-29T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 15,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90247",
+  "member_id": "M0725",
+  "book_id": "B1400",
+  "issue_date": {
+   "$date": "2025-02-27T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-03-13T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-02-11T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 90,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90248",
+  "member_id": "M1909",
+  "book_id": "B1390",
+  "issue_date": {
+   "$date": "2026-04-03T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-04-17T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-03-07T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 65,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90249",
+  "member_id": "M1177",
+  "book_id": "B0190",
+  "issue_date": {
+   "$date": "2026-04-14T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-04-28T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-03-29T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 40,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90250",
+  "member_id": "M0783",
+  "book_id": "B0012",
+  "issue_date": {
+   "$date": "2025-04-06T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-04-20T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-03-22T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 10,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90251",
+  "member_id": "M1466",
+  "book_id": "B0557",
+  "issue_date": {
+   "$date": "2025-12-25T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-01-08T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-12-22T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 15,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90252",
+  "member_id": "M1113",
+  "book_id": "B0722",
+  "issue_date": {
+   "$date": "2026-02-11T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-02-25T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-02-08T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 25,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90253",
+  "member_id": "M0921",
+  "book_id": "B0872",
+  "issue_date": {
+   "$date": "2025-04-19T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-05-03T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-04-18T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 70,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90254",
+  "member_id": "M1596",
+  "book_id": "B0804",
+  "issue_date": {
+   "$date": "2025-06-06T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-06-20T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-05-09T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 20,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90255",
+  "member_id": "M1271",
+  "book_id": "B0127",
+  "issue_date": {
+   "$date": "2026-01-22T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-02-05T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-01-03T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90256",
+  "member_id": "M0045",
+  "book_id": "B0336",
+  "issue_date": {
+   "$date": "2026-03-21T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-04-04T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-02-21T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90257",
+  "member_id": "M1041",
+  "book_id": "B0654",
+  "issue_date": {
+   "$date": "2025-09-28T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-10-12T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-09-26T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 65,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90258",
+  "member_id": "M0191",
+  "book_id": "B1247",
+  "issue_date": {
+   "$date": "2026-04-27T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-05-11T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-04-05T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 95,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90259",
+  "member_id": "M0132",
+  "book_id": "B0077",
+  "issue_date": {
+   "$date": "2025-05-20T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-06-03T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-05-01T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 105,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90260",
+  "member_id": "M0165",
+  "book_id": "B0250",
+  "issue_date": {
+   "$date": "2025-10-12T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-10-26T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-10-04T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90261",
+  "member_id": "M0432",
+  "book_id": "B0496",
+  "issue_date": {
+   "$date": "2026-04-30T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-05-14T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-04-23T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 70,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90262",
+  "member_id": "M0349",
+  "book_id": "B0793",
+  "issue_date": {
+   "$date": "2025-11-22T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-12-06T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-11-01T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90263",
+  "member_id": "M0902",
+  "book_id": "B1385",
+  "issue_date": {
+   "$date": "2025-02-13T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-02-27T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-01-20T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 40,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90264",
+  "member_id": "M0157",
+  "book_id": "B0639",
+  "issue_date": {
+   "$date": "2026-02-24T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-03-10T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-01-30T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 105,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90265",
+  "member_id": "M0888",
+  "book_id": "B0495",
+  "issue_date": {
+   "$date": "2025-06-13T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-06-27T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-06-07T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 80,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90266",
+  "member_id": "M0421",
+  "book_id": "B0426",
+  "issue_date": {
+   "$date": "2025-10-26T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-11-09T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-10-25T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90267",
+  "member_id": "M0528",
+  "book_id": "B0926",
+  "issue_date": {
+   "$date": "2025-10-09T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-10-23T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-09-09T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 30,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90268",
+  "member_id": "M1955",
+  "book_id": "B0377",
+  "issue_date": {
+   "$date": "2025-08-24T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-09-07T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-08-09T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90269",
+  "member_id": "M1207",
+  "book_id": "B0529",
+  "issue_date": {
+   "$date": "2025-07-09T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-07-23T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-06-18T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 100,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90270",
+  "member_id": "M0072",
+  "book_id": "B0127",
+  "issue_date": {
+   "$date": "2026-06-23T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-07-07T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-06-10T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 25,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90271",
+  "member_id": "M1078",
+  "book_id": "B1150",
+  "issue_date": {
+   "$date": "2025-01-17T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-01-31T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-01-11T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 105,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90272",
+  "member_id": "M0806",
+  "book_id": "B1072",
+  "issue_date": {
+   "$date": "2026-05-27T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-06-10T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-05-15T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 80,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90273",
+  "member_id": "M1291",
+  "book_id": "B1321",
+  "issue_date": {
+   "$date": "2025-03-06T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-03-20T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-02-06T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90274",
+  "member_id": "M0324",
+  "book_id": "B0251",
+  "issue_date": {
+   "$date": "2025-08-12T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-08-26T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-07-27T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 60,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90275",
+  "member_id": "M0110",
+  "book_id": "B0793",
+  "issue_date": {
+   "$date": "2025-08-01T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-08-15T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-07-25T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 25,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90276",
+  "member_id": "M0171",
+  "book_id": "B1211",
+  "issue_date": {
+   "$date": "2025-06-24T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-07-08T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-06-21T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90277",
+  "member_id": "M0943",
+  "book_id": "B1495",
+  "issue_date": {
+   "$date": "2026-01-06T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-01-20T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-12-24T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90278",
+  "member_id": "M0693",
+  "book_id": "B0241",
+  "issue_date": {
+   "$date": "2026-04-15T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-04-29T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-03-26T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90279",
+  "member_id": "M0616",
+  "book_id": "B0500",
+  "issue_date": {
+   "$date": "2025-08-12T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-08-26T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-07-31T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 20,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90280",
+  "member_id": "M0306",
+  "book_id": "B1246",
+  "issue_date": {
+   "$date": "2025-03-14T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-03-28T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-02-28T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 105,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90281",
+  "member_id": "M1312",
+  "book_id": "B1351",
+  "issue_date": {
+   "$date": "2025-02-08T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-02-22T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-01-09T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 15,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90282",
+  "member_id": "M0406",
+  "book_id": "B0710",
+  "issue_date": {
+   "$date": "2025-11-01T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-11-15T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-10-03T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 65,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90283",
+  "member_id": "M0463",
+  "book_id": "B1231",
+  "issue_date": {
+   "$date": "2025-06-12T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-06-26T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-06-07T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 40,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90284",
+  "member_id": "M1798",
+  "book_id": "B1288",
+  "issue_date": {
+   "$date": "2025-10-26T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-11-09T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-10-08T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 105,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90285",
+  "member_id": "M0034",
+  "book_id": "B1461",
+  "issue_date": {
+   "$date": "2025-10-18T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-11-01T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-10-07T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 5,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90286",
+  "member_id": "M0216",
+  "book_id": "B1206",
+  "issue_date": {
+   "$date": "2026-01-15T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-01-29T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-12-27T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90287",
+  "member_id": "M0257",
+  "book_id": "B1483",
+  "issue_date": {
+   "$date": "2026-03-25T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-04-08T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-03-03T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 70,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90288",
+  "member_id": "M0661",
+  "book_id": "B1400",
+  "issue_date": {
+   "$date": "2025-09-14T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-09-28T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-08-22T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90289",
+  "member_id": "M1877",
+  "book_id": "B1188",
+  "issue_date": {
+   "$date": "2025-01-14T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-01-28T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-01-11T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90290",
+  "member_id": "M1658",
+  "book_id": "B1239",
+  "issue_date": {
+   "$date": "2025-12-24T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-01-07T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-11-25T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90291",
+  "member_id": "M0692",
+  "book_id": "B0620",
+  "issue_date": {
+   "$date": "2025-05-31T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-06-14T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-05-18T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 70,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90292",
+  "member_id": "M0230",
+  "book_id": "B0490",
+  "issue_date": {
+   "$date": "2025-02-06T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-02-20T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-01-17T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90293",
+  "member_id": "M1107",
+  "book_id": "B0098",
+  "issue_date": {
+   "$date": "2025-11-02T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-11-16T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-10-30T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90294",
+  "member_id": "M1269",
+  "book_id": "B0610",
+  "issue_date": {
+   "$date": "2026-02-08T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-02-22T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-01-27T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90295",
+  "member_id": "M0796",
+  "book_id": "B1310",
+  "issue_date": {
+   "$date": "2025-08-14T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-08-28T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-07-27T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 60,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90296",
+  "member_id": "M0409",
+  "book_id": "B0155",
+  "issue_date": {
+   "$date": "2025-01-03T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-01-17T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2024-12-13T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90297",
+  "member_id": "M1073",
+  "book_id": "B0642",
+  "issue_date": {
+   "$date": "2025-02-04T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-02-18T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-01-30T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 80,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90298",
+  "member_id": "M0699",
+  "book_id": "B0419",
+  "issue_date": {
+   "$date": "2025-01-07T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-01-21T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2024-12-12T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 100,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90299",
+  "member_id": "M0896",
+  "book_id": "B0731",
+  "issue_date": {
+   "$date": "2025-02-23T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-03-09T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-02-22T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 50,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90300",
+  "member_id": "M1942",
+  "book_id": "B1138",
+  "issue_date": {
+   "$date": "2025-04-17T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-05-01T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-03-28T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 55,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90301",
+  "member_id": "M1856",
+  "book_id": "B0920",
+  "issue_date": {
+   "$date": "2025-05-21T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-06-04T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-05-18T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90302",
+  "member_id": "M1524",
+  "book_id": "B1428",
+  "issue_date": {
+   "$date": "2026-03-22T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-04-05T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-03-21T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 80,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90303",
+  "member_id": "M1202",
+  "book_id": "B0090",
+  "issue_date": {
+   "$date": "2025-05-04T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-05-18T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-04-05T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 5,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90304",
+  "member_id": "M0539",
+  "book_id": "B1080",
+  "issue_date": {
+   "$date": "2025-01-15T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-01-29T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-01-14T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 70,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90305",
+  "member_id": "M1164",
+  "book_id": "B0286",
+  "issue_date": {
+   "$date": "2025-07-07T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-07-21T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-06-29T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 55,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90306",
+  "member_id": "M1758",
+  "book_id": "B0644",
+  "issue_date": {
+   "$date": "2026-04-27T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-05-11T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-04-01T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 95,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90307",
+  "member_id": "M0214",
+  "book_id": "B0862",
+  "issue_date": {
+   "$date": "2025-06-26T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-07-10T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-06-12T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 45,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90308",
+  "member_id": "M0907",
+  "book_id": "B0776",
+  "issue_date": {
+   "$date": "2026-05-24T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-06-07T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-05-10T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 90,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90309",
+  "member_id": "M0822",
+  "book_id": "B0627",
+  "issue_date": {
+   "$date": "2026-03-19T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-04-02T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-03-04T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 5,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90310",
+  "member_id": "M0640",
+  "book_id": "B0460",
+  "issue_date": {
+   "$date": "2025-11-24T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-12-08T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-10-29T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 30,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90311",
+  "member_id": "M0370",
+  "book_id": "B0697",
+  "issue_date": {
+   "$date": "2026-03-10T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-03-24T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-02-27T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90312",
+  "member_id": "M1829",
+  "book_id": "B0139",
+  "issue_date": {
+   "$date": "2026-05-29T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-06-12T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-05-11T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90313",
+  "member_id": "M1540",
+  "book_id": "B0282",
+  "issue_date": {
+   "$date": "2025-12-22T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-01-05T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-12-20T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 40,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90314",
+  "member_id": "M1521",
+  "book_id": "B0570",
+  "issue_date": {
+   "$date": "2025-08-26T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-09-09T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-08-05T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 100,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90315",
+  "member_id": "M1062",
+  "book_id": "B0450",
+  "issue_date": {
+   "$date": "2025-09-09T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-09-23T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-08-22T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90316",
+  "member_id": "M1600",
+  "book_id": "B0817",
+  "issue_date": {
+   "$date": "2025-11-21T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-12-05T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-11-15T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90317",
+  "member_id": "M1471",
+  "book_id": "B1113",
+  "issue_date": {
+   "$date": "2025-11-07T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-11-21T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-10-08T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90318",
+  "member_id": "M1702",
+  "book_id": "B0617",
+  "issue_date": {
+   "$date": "2026-06-08T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-06-22T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-05-23T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90319",
+  "member_id": "M1726",
+  "book_id": "B1386",
+  "issue_date": {
+   "$date": "2025-04-16T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-04-30T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-04-08T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90320",
+  "member_id": "M0706",
+  "book_id": "B1135",
+  "issue_date": {
+   "$date": "2025-02-18T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-03-04T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-02-10T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 70,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90321",
+  "member_id": "M1684",
+  "book_id": "B1305",
+  "issue_date": {
+   "$date": "2025-10-03T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-10-17T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-09-17T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 15,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90322",
+  "member_id": "M1831",
+  "book_id": "B1255",
+  "issue_date": {
+   "$date": "2026-01-01T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-01-15T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-12-17T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 60,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90323",
+  "member_id": "M0039",
+  "book_id": "B0143",
+  "issue_date": {
+   "$date": "2025-12-19T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-01-02T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-11-29T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90324",
+  "member_id": "M1784",
+  "book_id": "B1032",
+  "issue_date": {
+   "$date": "2025-07-23T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-08-06T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-07-03T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 45,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90325",
+  "member_id": "M1209",
+  "book_id": "B1055",
+  "issue_date": {
+   "$date": "2025-09-16T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-09-30T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-08-22T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90326",
+  "member_id": "M0507",
+  "book_id": "B0611",
+  "issue_date": {
+   "$date": "2025-04-12T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-04-26T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-03-17T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 105,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90327",
+  "member_id": "M1952",
+  "book_id": "B0325",
+  "issue_date": {
+   "$date": "2025-04-20T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-05-04T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-04-05T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 20,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90328",
+  "member_id": "M0202",
+  "book_id": "B0888",
+  "issue_date": {
+   "$date": "2025-09-21T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-10-05T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-08-27T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 10,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90329",
+  "member_id": "M0307",
+  "book_id": "B0604",
+  "issue_date": {
+   "$date": "2025-04-03T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-04-17T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-03-12T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 100,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90330",
+  "member_id": "M1693",
+  "book_id": "B0790",
+  "issue_date": {
+   "$date": "2026-03-09T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-03-23T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-02-07T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 90,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90331",
+  "member_id": "M1910",
+  "book_id": "B0601",
+  "issue_date": {
+   "$date": "2025-07-17T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-07-31T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-06-26T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 95,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90332",
+  "member_id": "M0285",
+  "book_id": "B0126",
+  "issue_date": {
+   "$date": "2026-03-21T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-04-04T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-02-20T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 50,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90333",
+  "member_id": "M1213",
+  "book_id": "B0031",
+  "issue_date": {
+   "$date": "2026-02-11T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-02-25T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-01-22T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 100,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90334",
+  "member_id": "M1464",
+  "book_id": "B0889",
+  "issue_date": {
+   "$date": "2026-02-26T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-03-12T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-02-01T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 25,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90335",
+  "member_id": "M0742",
+  "book_id": "B1194",
+  "issue_date": {
+   "$date": "2025-05-13T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-05-27T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-04-19T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 75,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90336",
+  "member_id": "M0546",
+  "book_id": "B0749",
+  "issue_date": {
+   "$date": "2025-08-20T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-09-03T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-08-13T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90337",
+  "member_id": "M0027",
+  "book_id": "B1003",
+  "issue_date": {
+   "$date": "2025-05-06T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-05-20T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-05-03T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 45,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90338",
+  "member_id": "M1567",
+  "book_id": "B1137",
+  "issue_date": {
+   "$date": "2025-08-06T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-08-20T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-07-14T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 15,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90339",
+  "member_id": "M1775",
+  "book_id": "B1386",
+  "issue_date": {
+   "$date": "2025-11-11T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-11-25T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-10-30T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 105,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90340",
+  "member_id": "M1025",
+  "book_id": "B0879",
+  "issue_date": {
+   "$date": "2025-10-21T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-11-04T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-09-22T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 45,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90341",
+  "member_id": "M0979",
+  "book_id": "B0469",
+  "issue_date": {
+   "$date": "2026-06-19T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-07-03T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-06-02T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90342",
+  "member_id": "M0300",
+  "book_id": "B0150",
+  "issue_date": {
+   "$date": "2025-03-04T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-03-18T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-02-04T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90343",
+  "member_id": "M1404",
+  "book_id": "B1498",
+  "issue_date": {
+   "$date": "2025-06-27T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-07-11T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-06-07T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90344",
+  "member_id": "M1994",
+  "book_id": "B0040",
+  "issue_date": {
+   "$date": "2026-03-31T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-04-14T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-03-07T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90345",
+  "member_id": "M0484",
+  "book_id": "B1220",
+  "issue_date": {
+   "$date": "2026-04-01T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-04-15T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-03-25T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 5,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90346",
+  "member_id": "M0953",
+  "book_id": "B0020",
+  "issue_date": {
+   "$date": "2025-10-23T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-11-06T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-10-10T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 25,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90347",
+  "member_id": "M0489",
+  "book_id": "B0252",
+  "issue_date": {
+   "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-01-28T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-01-03T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90348",
+  "member_id": "M1367",
+  "book_id": "B0894",
+  "issue_date": {
+   "$date": "2026-05-02T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-05-16T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-04-16T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90349",
+  "member_id": "M0244",
+  "book_id": "B1413",
+  "issue_date": {
+   "$date": "2026-06-23T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-07-07T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-06-13T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 65,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90350",
+  "member_id": "M1775",
+  "book_id": "B0030",
+  "issue_date": {
+   "$date": "2026-05-19T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-06-02T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-04-28T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90351",
+  "member_id": "M0544",
+  "book_id": "B1391",
+  "issue_date": {
+   "$date": "2026-02-20T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-03-06T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-02-03T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 100,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90352",
+  "member_id": "M1900",
+  "book_id": "B1337",
+  "issue_date": {
+   "$date": "2025-08-29T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-09-12T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-08-18T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90353",
+  "member_id": "M1466",
+  "book_id": "B0305",
+  "issue_date": {
+   "$date": "2025-04-04T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-04-18T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-03-18T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90354",
+  "member_id": "M0341",
+  "book_id": "B0041",
+  "issue_date": {
+   "$date": "2025-03-05T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-03-19T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-02-20T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90355",
+  "member_id": "M1915",
+  "book_id": "B0720",
+  "issue_date": {
+   "$date": "2026-03-05T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-03-19T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-02-16T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 60,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90356",
+  "member_id": "M0696",
+  "book_id": "B0081",
+  "issue_date": {
+   "$date": "2026-01-08T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-01-22T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-12-28T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90357",
+  "member_id": "M0275",
+  "book_id": "B0480",
+  "issue_date": {
+   "$date": "2026-05-20T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-06-03T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-05-02T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90358",
+  "member_id": "M0784",
+  "book_id": "B0682",
+  "issue_date": {
+   "$date": "2025-07-06T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-07-20T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-06-07T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 55,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90359",
+  "member_id": "M0435",
+  "book_id": "B1496",
+  "issue_date": {
+   "$date": "2026-06-04T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-06-18T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-05-19T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 45,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90360",
+  "member_id": "M1100",
+  "book_id": "B0542",
+  "issue_date": {
+   "$date": "2025-04-25T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-05-09T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-04-02T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": 0,
+  "reject_reason": "return_date is before issue_date"
+ },
+ {
+  "loan_id": "L90361",
+  "member_id": "M1635",
+  "book_id": "B0550",
+  "issue_date": {
+   "$date": "2026-03-24T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-04-07T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-04-25T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": -75,
+  "reject_reason": "negative fine (-75)"
+ },
+ {
+  "loan_id": "L90362",
+  "member_id": "M0931",
+  "book_id": "B1173",
+  "issue_date": {
+   "$date": "2025-05-18T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-06-01T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-06-20T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": -60,
+  "reject_reason": "negative fine (-60)"
+ },
+ {
+  "loan_id": "L90363",
+  "member_id": "M0082",
+  "book_id": "B0120",
+  "issue_date": {
+   "$date": "2025-03-19T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-04-02T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-04-13T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": -120,
+  "reject_reason": "negative fine (-120)"
+ },
+ {
+  "loan_id": "L90364",
+  "member_id": "M1756",
+  "book_id": "B1378",
+  "issue_date": {
+   "$date": "2025-01-04T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-01-18T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-02-02T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": -155,
+  "reject_reason": "negative fine (-155)"
+ },
+ {
+  "loan_id": "L90365",
+  "member_id": "M1131",
+  "book_id": "B0395",
+  "issue_date": {
+   "$date": "2025-10-28T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-11-11T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-12-02T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": -95,
+  "reject_reason": "negative fine (-95)"
+ },
+ {
+  "loan_id": "L90366",
+  "member_id": "M0790",
+  "book_id": "B0317",
+  "issue_date": {
+   "$date": "2026-05-23T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-06-06T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-06-16T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": -100,
+  "reject_reason": "negative fine (-100)"
+ },
+ {
+  "loan_id": "L90367",
+  "member_id": "M0696",
+  "book_id": "B0308",
+  "issue_date": {
+   "$date": "2025-04-21T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-05-05T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-04-26T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": -75,
+  "reject_reason": "negative fine (-75)"
+ },
+ {
+  "loan_id": "L90368",
+  "member_id": "M0718",
+  "book_id": "B0228",
+  "issue_date": {
+   "$date": "2025-10-09T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-10-23T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-11-08T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": -75,
+  "reject_reason": "negative fine (-75)"
+ },
+ {
+  "loan_id": "L90369",
+  "member_id": "M0882",
+  "book_id": "B0013",
+  "issue_date": {
+   "$date": "2026-02-04T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-02-18T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-02-08T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": -175,
+  "reject_reason": "negative fine (-175)"
+ },
+ {
+  "loan_id": "L90370",
+  "member_id": "M0210",
+  "book_id": "B1105",
+  "issue_date": {
+   "$date": "2026-04-02T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-04-16T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-05-07T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": -150,
+  "reject_reason": "negative fine (-150)"
+ },
+ {
+  "loan_id": "L90371",
+  "member_id": "M0907",
+  "book_id": "B1209",
+  "issue_date": {
+   "$date": "2025-11-12T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-11-26T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-12-07T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": -50,
+  "reject_reason": "negative fine (-50)"
+ },
+ {
+  "loan_id": "L90372",
+  "member_id": "M0819",
+  "book_id": "B0099",
+  "issue_date": {
+   "$date": "2025-02-15T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-03-01T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-02-21T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": -65,
+  "reject_reason": "negative fine (-65)"
+ },
+ {
+  "loan_id": "L90373",
+  "member_id": "M1480",
+  "book_id": "B0540",
+  "issue_date": {
+   "$date": "2025-06-03T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-06-17T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-06-23T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": -85,
+  "reject_reason": "negative fine (-85)"
+ },
+ {
+  "loan_id": "L90374",
+  "member_id": "M0140",
+  "book_id": "B0534",
+  "issue_date": {
+   "$date": "2026-05-01T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-05-15T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-05-27T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": -35,
+  "reject_reason": "negative fine (-35)"
+ },
+ {
+  "loan_id": "L90375",
+  "member_id": "M0203",
+  "book_id": "B1497",
+  "issue_date": {
+   "$date": "2026-02-22T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-03-08T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-03-22T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": -85,
+  "reject_reason": "negative fine (-85)"
+ },
+ {
+  "loan_id": "L90376",
+  "member_id": "M0035",
+  "book_id": "B1290",
+  "issue_date": {
+   "$date": "2025-08-24T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-09-07T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-09-09T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": -50,
+  "reject_reason": "negative fine (-50)"
+ },
+ {
+  "loan_id": "L90377",
+  "member_id": "M0579",
+  "book_id": "B0318",
+  "issue_date": {
+   "$date": "2025-05-07T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-05-21T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-05-21T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": -190,
+  "reject_reason": "negative fine (-190)"
+ },
+ {
+  "loan_id": "L90378",
+  "member_id": "M1969",
+  "book_id": "B0796",
+  "issue_date": {
+   "$date": "2025-06-25T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-07-09T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-07-17T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": -70,
+  "reject_reason": "negative fine (-70)"
+ },
+ {
+  "loan_id": "L90379",
+  "member_id": "M0702",
+  "book_id": "B1063",
+  "issue_date": {
+   "$date": "2025-02-21T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-03-07T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-02-24T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": -185,
+  "reject_reason": "negative fine (-185)"
+ },
+ {
+  "loan_id": "L90380",
+  "member_id": "M1206",
+  "book_id": "B0735",
+  "issue_date": {
+   "$date": "2026-03-28T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-04-11T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-04-14T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": -35,
+  "reject_reason": "negative fine (-35)"
+ },
+ {
+  "loan_id": "L90381",
+  "member_id": "M1449",
+  "book_id": "B0193",
+  "issue_date": {
+   "$date": "2026-04-01T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-04-15T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-05-05T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": -30,
+  "reject_reason": "negative fine (-30)"
+ },
+ {
+  "loan_id": "L90382",
+  "member_id": "M0219",
+  "book_id": "B0276",
+  "issue_date": {
+   "$date": "2025-09-04T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-09-18T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-10-01T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": -185,
+  "reject_reason": "negative fine (-185)"
+ },
+ {
+  "loan_id": "L90383",
+  "member_id": "M0539",
+  "book_id": "B0236",
+  "issue_date": {
+   "$date": "2025-09-27T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-10-11T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-09-29T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": -135,
+  "reject_reason": "negative fine (-135)"
+ },
+ {
+  "loan_id": "L90384",
+  "member_id": "M1419",
+  "book_id": "B0666",
+  "issue_date": {
+   "$date": "2026-01-03T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-01-17T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-01-12T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": -165,
+  "reject_reason": "negative fine (-165)"
+ },
+ {
+  "loan_id": "L90385",
+  "member_id": "M0689",
+  "book_id": "B0841",
+  "issue_date": {
+   "$date": "2026-04-28T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-05-12T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-05-06T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": -135,
+  "reject_reason": "negative fine (-135)"
+ },
+ {
+  "loan_id": "L90386",
+  "member_id": "M1180",
+  "book_id": "B1048",
+  "issue_date": {
+   "$date": "2025-02-18T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-03-04T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-03-07T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": -60,
+  "reject_reason": "negative fine (-60)"
+ },
+ {
+  "loan_id": "L90387",
+  "member_id": "M0893",
+  "book_id": "B0096",
+  "issue_date": {
+   "$date": "2025-09-13T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-09-27T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-10-14T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": -40,
+  "reject_reason": "negative fine (-40)"
+ },
+ {
+  "loan_id": "L90388",
+  "member_id": "M1112",
+  "book_id": "B0485",
+  "issue_date": {
+   "$date": "2025-04-20T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-05-04T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-05-08T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": -35,
+  "reject_reason": "negative fine (-35)"
+ },
+ {
+  "loan_id": "L90389",
+  "member_id": "M1381",
+  "book_id": "B1138",
+  "issue_date": {
+   "$date": "2025-06-29T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-07-13T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-08-02T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": -80,
+  "reject_reason": "negative fine (-80)"
+ },
+ {
+  "loan_id": "L90390",
+  "member_id": "M1080",
+  "book_id": "B1489",
+  "issue_date": {
+   "$date": "2025-06-01T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-06-15T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-06-06T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": -160,
+  "reject_reason": "negative fine (-160)"
+ },
+ {
+  "loan_id": "L90391",
+  "member_id": "M1636",
+  "book_id": "B0753",
+  "issue_date": {
+   "$date": "2025-01-01T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-01-15T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-01-21T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": -120,
+  "reject_reason": "negative fine (-120)"
+ },
+ {
+  "loan_id": "L90392",
+  "member_id": "M1890",
+  "book_id": "B0411",
+  "issue_date": {
+   "$date": "2025-07-17T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-07-31T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-08-17T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": -195,
+  "reject_reason": "negative fine (-195)"
+ },
+ {
+  "loan_id": "L90393",
+  "member_id": "M1317",
+  "book_id": "B0499",
+  "issue_date": {
+   "$date": "2025-02-19T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-03-05T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-03-08T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": -140,
+  "reject_reason": "negative fine (-140)"
+ },
+ {
+  "loan_id": "L90394",
+  "member_id": "M0438",
+  "book_id": "B1441",
+  "issue_date": {
+   "$date": "2025-07-19T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-08-02T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-07-30T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": -95,
+  "reject_reason": "negative fine (-95)"
+ },
+ {
+  "loan_id": "L90395",
+  "member_id": "M0545",
+  "book_id": "B1177",
+  "issue_date": {
+   "$date": "2025-04-21T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-05-05T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-05-15T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": -165,
+  "reject_reason": "negative fine (-165)"
+ },
+ {
+  "loan_id": "L90396",
+  "member_id": "M1763",
+  "book_id": "B0791",
+  "issue_date": {
+   "$date": "2025-09-10T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-09-24T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-10-03T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": -175,
+  "reject_reason": "negative fine (-175)"
+ },
+ {
+  "loan_id": "L90397",
+  "member_id": "M1418",
+  "book_id": "B0765",
+  "issue_date": {
+   "$date": "2026-02-07T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-02-21T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-02-24T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": -145,
+  "reject_reason": "negative fine (-145)"
+ },
+ {
+  "loan_id": "L90398",
+  "member_id": "M0766",
+  "book_id": "B0039",
+  "issue_date": {
+   "$date": "2025-01-07T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-01-21T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-01-23T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": -60,
+  "reject_reason": "negative fine (-60)"
+ },
+ {
+  "loan_id": "L90399",
+  "member_id": "M0619",
+  "book_id": "B0609",
+  "issue_date": {
+   "$date": "2025-10-23T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-11-06T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-10-29T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": -15,
+  "reject_reason": "negative fine (-15)"
+ },
+ {
+  "loan_id": "L90400",
+  "member_id": "M0154",
+  "book_id": "B0805",
+  "issue_date": {
+   "$date": "2025-11-23T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-12-07T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-11-25T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": -125,
+  "reject_reason": "negative fine (-125)"
+ },
+ {
+  "loan_id": "L90401",
+  "member_id": "M0241",
+  "book_id": "B0882",
+  "issue_date": {
+   "$date": "2025-11-15T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-11-29T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-12-18T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": -160,
+  "reject_reason": "negative fine (-160)"
+ },
+ {
+  "loan_id": "L90402",
+  "member_id": "M1288",
+  "book_id": "B1070",
+  "issue_date": {
+   "$date": "2025-04-08T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-04-22T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-04-24T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": -195,
+  "reject_reason": "negative fine (-195)"
+ },
+ {
+  "loan_id": "L90403",
+  "member_id": "M1346",
+  "book_id": "B1473",
+  "issue_date": {
+   "$date": "2025-02-24T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-03-10T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-03-13T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": -150,
+  "reject_reason": "negative fine (-150)"
+ },
+ {
+  "loan_id": "L90404",
+  "member_id": "M1973",
+  "book_id": "B0804",
+  "issue_date": {
+   "$date": "2026-01-27T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-02-10T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-02-03T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": -55,
+  "reject_reason": "negative fine (-55)"
+ },
+ {
+  "loan_id": "L90405",
+  "member_id": "M0280",
+  "book_id": "B0491",
+  "issue_date": {
+   "$date": "2025-09-03T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-09-17T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-09-22T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": -65,
+  "reject_reason": "negative fine (-65)"
+ },
+ {
+  "loan_id": "L90406",
+  "member_id": "M0821",
+  "book_id": "B0516",
+  "issue_date": {
+   "$date": "2026-05-01T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-05-15T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-05-27T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": -180,
+  "reject_reason": "negative fine (-180)"
+ },
+ {
+  "loan_id": "L90407",
+  "member_id": "M1056",
+  "book_id": "B1001",
+  "issue_date": {
+   "$date": "2025-09-17T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-10-01T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-09-26T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": -95,
+  "reject_reason": "negative fine (-95)"
+ },
+ {
+  "loan_id": "L90408",
+  "member_id": "M0156",
+  "book_id": "B0302",
+  "issue_date": {
+   "$date": "2025-06-18T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-07-02T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-07-17T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": -50,
+  "reject_reason": "negative fine (-50)"
+ },
+ {
+  "loan_id": "L90409",
+  "member_id": "M0102",
+  "book_id": "B1483",
+  "issue_date": {
+   "$date": "2025-10-01T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-10-15T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-10-23T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": -165,
+  "reject_reason": "negative fine (-165)"
+ },
+ {
+  "loan_id": "L90410",
+  "member_id": "M1787",
+  "book_id": "B0308",
+  "issue_date": {
+   "$date": "2026-05-02T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-05-16T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-05-20T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": -30,
+  "reject_reason": "negative fine (-30)"
+ },
+ {
+  "loan_id": "L90411",
+  "member_id": "M0311",
+  "book_id": "B1173",
+  "issue_date": {
+   "$date": "2025-03-20T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-04-03T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-04-17T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": -165,
+  "reject_reason": "negative fine (-165)"
+ },
+ {
+  "loan_id": "L90412",
+  "member_id": "M0584",
+  "book_id": "B0565",
+  "issue_date": {
+   "$date": "2025-07-24T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-08-07T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-08-18T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": -60,
+  "reject_reason": "negative fine (-60)"
+ },
+ {
+  "loan_id": "L90413",
+  "member_id": "M1181",
+  "book_id": "B0061",
+  "issue_date": {
+   "$date": "2026-01-11T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-01-25T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-02-01T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": -130,
+  "reject_reason": "negative fine (-130)"
+ },
+ {
+  "loan_id": "L90414",
+  "member_id": "M0632",
+  "book_id": "B0215",
+  "issue_date": {
+   "$date": "2026-04-03T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-04-17T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-04-07T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": -190,
+  "reject_reason": "negative fine (-190)"
+ },
+ {
+  "loan_id": "L90415",
+  "member_id": "M0095",
+  "book_id": "B1392",
+  "issue_date": {
+   "$date": "2025-01-14T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-01-28T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-01-29T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": -120,
+  "reject_reason": "negative fine (-120)"
+ },
+ {
+  "loan_id": "L90416",
+  "member_id": "M1583",
+  "book_id": "B0276",
+  "issue_date": {
+   "$date": "2026-05-01T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-05-15T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-05-22T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": -95,
+  "reject_reason": "negative fine (-95)"
+ },
+ {
+  "loan_id": "L90417",
+  "member_id": "M1979",
+  "book_id": "B0256",
+  "issue_date": {
+   "$date": "2025-03-23T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-04-06T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-04-08T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": -190,
+  "reject_reason": "negative fine (-190)"
+ },
+ {
+  "loan_id": "L90418",
+  "member_id": "M1299",
+  "book_id": "B0373",
+  "issue_date": {
+   "$date": "2025-12-05T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-12-19T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-01-03T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": -10,
+  "reject_reason": "negative fine (-10)"
+ },
+ {
+  "loan_id": "L90419",
+  "member_id": "M0762",
+  "book_id": "B0399",
+  "issue_date": {
+   "$date": "2026-02-21T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-03-07T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-03-07T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": -20,
+  "reject_reason": "negative fine (-20)"
+ },
+ {
+  "loan_id": "L90420",
+  "member_id": "M1459",
+  "book_id": "B0906",
+  "issue_date": {
+   "$date": "2025-03-22T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-04-05T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-04-25T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": -25,
+  "reject_reason": "negative fine (-25)"
+ },
+ {
+  "loan_id": "L90421",
+  "member_id": "M1680",
+  "book_id": "B0444",
+  "issue_date": {
+   "$date": "2025-07-08T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-07-22T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-07-30T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": -10,
+  "reject_reason": "negative fine (-10)"
+ },
+ {
+  "loan_id": "L90422",
+  "member_id": "M0395",
+  "book_id": "B0472",
+  "issue_date": {
+   "$date": "2025-09-25T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-10-09T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-09-27T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": -75,
+  "reject_reason": "negative fine (-75)"
+ },
+ {
+  "loan_id": "L90423",
+  "member_id": "M0465",
+  "book_id": "B1271",
+  "issue_date": {
+   "$date": "2026-04-02T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-04-16T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-04-15T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": -170,
+  "reject_reason": "negative fine (-170)"
+ },
+ {
+  "loan_id": "L90424",
+  "member_id": "M1300",
+  "book_id": "B0633",
+  "issue_date": {
+   "$date": "2026-02-23T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-03-09T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-03-22T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": -5,
+  "reject_reason": "negative fine (-5)"
+ },
+ {
+  "loan_id": "L90425",
+  "member_id": "M1351",
+  "book_id": "B0973",
+  "issue_date": {
+   "$date": "2026-06-13T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-06-27T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-06-22T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": -35,
+  "reject_reason": "negative fine (-35)"
+ },
+ {
+  "loan_id": "L90426",
+  "member_id": "M0084",
+  "book_id": "B0759",
+  "issue_date": {
+   "$date": "2026-03-29T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-04-12T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-04-07T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": -60,
+  "reject_reason": "negative fine (-60)"
+ },
+ {
+  "loan_id": "L90427",
+  "member_id": "M0067",
+  "book_id": "B0632",
+  "issue_date": {
+   "$date": "2025-04-01T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-04-15T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-04-27T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": -35,
+  "reject_reason": "negative fine (-35)"
+ },
+ {
+  "loan_id": "L90428",
+  "member_id": "M1592",
+  "book_id": "B0321",
+  "issue_date": {
+   "$date": "2025-02-10T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-02-24T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-02-26T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": -185,
+  "reject_reason": "negative fine (-185)"
+ },
+ {
+  "loan_id": "L90429",
+  "member_id": "M0591",
+  "book_id": "B1195",
+  "issue_date": {
+   "$date": "2025-11-12T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-11-26T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-12-12T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": -45,
+  "reject_reason": "negative fine (-45)"
+ },
+ {
+  "loan_id": "L90430",
+  "member_id": "M0950",
+  "book_id": "B0501",
+  "issue_date": {
+   "$date": "2025-10-28T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-11-11T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-10-31T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": -85,
+  "reject_reason": "negative fine (-85)"
+ },
+ {
+  "loan_id": "L90431",
+  "member_id": "M1681",
+  "book_id": "B1219",
+  "issue_date": {
+   "$date": "2025-02-08T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-02-22T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-03-15T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": -95,
+  "reject_reason": "negative fine (-95)"
+ },
+ {
+  "loan_id": "L90432",
+  "member_id": "M0691",
+  "book_id": "B1188",
+  "issue_date": {
+   "$date": "2026-05-25T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-06-08T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-06-07T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": -130,
+  "reject_reason": "negative fine (-130)"
+ },
+ {
+  "loan_id": "L90433",
+  "member_id": "M1606",
+  "book_id": "B0897",
+  "issue_date": {
+   "$date": "2025-11-13T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-11-27T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-12-12T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": -70,
+  "reject_reason": "negative fine (-70)"
+ },
+ {
+  "loan_id": "L90434",
+  "member_id": "M1090",
+  "book_id": "B0443",
+  "issue_date": {
+   "$date": "2026-06-22T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-07-06T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-07-08T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": -65,
+  "reject_reason": "negative fine (-65)"
+ },
+ {
+  "loan_id": "L90435",
+  "member_id": "M0085",
+  "book_id": "B1364",
+  "issue_date": {
+   "$date": "2025-02-13T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-02-27T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-03-03T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": -20,
+  "reject_reason": "negative fine (-20)"
+ },
+ {
+  "loan_id": "L90436",
+  "member_id": "M1630",
+  "book_id": "B1424",
+  "issue_date": {
+   "$date": "2025-12-10T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-12-24T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-01-12T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": -55,
+  "reject_reason": "negative fine (-55)"
+ },
+ {
+  "loan_id": "L90437",
+  "member_id": "M0416",
+  "book_id": "B1248",
+  "issue_date": {
+   "$date": "2025-04-11T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-04-25T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-05-05T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": -185,
+  "reject_reason": "negative fine (-185)"
+ },
+ {
+  "loan_id": "L90438",
+  "member_id": "M0789",
+  "book_id": "B1370",
+  "issue_date": {
+   "$date": "2025-01-21T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-02-04T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-01-31T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": -145,
+  "reject_reason": "negative fine (-145)"
+ },
+ {
+  "loan_id": "L90439",
+  "member_id": "M0458",
+  "book_id": "B1351",
+  "issue_date": {
+   "$date": "2026-05-22T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-06-05T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-05-30T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": -75,
+  "reject_reason": "negative fine (-75)"
+ },
+ {
+  "loan_id": "L90440",
+  "member_id": "M1311",
+  "book_id": "B0272",
+  "issue_date": {
+   "$date": "2025-05-16T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-05-30T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-06-20T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": -185,
+  "reject_reason": "negative fine (-185)"
+ },
+ {
+  "loan_id": "L90441",
+  "member_id": "M1010",
+  "book_id": "B0790",
+  "issue_date": {
+   "$date": "2025-01-21T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-02-04T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-02-22T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": -190,
+  "reject_reason": "negative fine (-190)"
+ },
+ {
+  "loan_id": "L90442",
+  "member_id": "M1688",
+  "book_id": "B1005",
+  "issue_date": {
+   "$date": "2026-03-25T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-04-08T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-04-19T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": -110,
+  "reject_reason": "negative fine (-110)"
+ },
+ {
+  "loan_id": "L90443",
+  "member_id": "M0892",
+  "book_id": "B0666",
+  "issue_date": {
+   "$date": "2025-01-12T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-01-26T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-02-10T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": -190,
+  "reject_reason": "negative fine (-190)"
+ },
+ {
+  "loan_id": "L90444",
+  "member_id": "M1481",
+  "book_id": "B1183",
+  "issue_date": {
+   "$date": "2026-02-11T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-02-25T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-03-18T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": -185,
+  "reject_reason": "negative fine (-185)"
+ },
+ {
+  "loan_id": "L90445",
+  "member_id": "M0684",
+  "book_id": "B1356",
+  "issue_date": {
+   "$date": "2025-03-10T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-03-24T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-04-13T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": -50,
+  "reject_reason": "negative fine (-50)"
+ },
+ {
+  "loan_id": "L90446",
+  "member_id": "M1402",
+  "book_id": "B0574",
+  "issue_date": {
+   "$date": "2025-03-26T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-04-09T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-04-30T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": -160,
+  "reject_reason": "negative fine (-160)"
+ },
+ {
+  "loan_id": "L90447",
+  "member_id": "M0805",
+  "book_id": "B1001",
+  "issue_date": {
+   "$date": "2025-08-31T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-09-14T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-09-12T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": -100,
+  "reject_reason": "negative fine (-100)"
+ },
+ {
+  "loan_id": "L90448",
+  "member_id": "M0001",
+  "book_id": "B1337",
+  "issue_date": {
+   "$date": "2026-03-05T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2026-03-19T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2026-03-27T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": -15,
+  "reject_reason": "negative fine (-15)"
+ },
+ {
+  "loan_id": "L90449",
+  "member_id": "M0950",
+  "book_id": "B0591",
+  "issue_date": {
+   "$date": "2025-08-14T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-08-28T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-09-13T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": -65,
+  "reject_reason": "negative fine (-65)"
+ },
+ {
+  "loan_id": "L90450",
+  "member_id": "M1789",
+  "book_id": "B0679",
+  "issue_date": {
+   "$date": "2025-01-06T00:00:00.000Z"
+  },
+  "due_date": {
+   "$date": "2025-01-20T00:00:00.000Z"
+  },
+  "return_date": {
+   "$date": "2025-01-16T00:00:00.000Z"
+  },
+  "status": "returned",
+  "fine_inr": -75,
+  "reject_reason": "negative fine (-75)"
+ }
+]
