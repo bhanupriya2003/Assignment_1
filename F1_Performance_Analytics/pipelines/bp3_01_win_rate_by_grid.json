@@ -1,0 +1,61 @@
+[
+  {
+    "$match": {
+      "gridPositionNumber": {
+        "$gte": 1,
+        "$lte": 20
+      }
+    }
+  },
+  {
+    "$group": {
+      "_id": "$gridPositionNumber",
+      "starts": {
+        "$sum": 1
+      },
+      "wins": {
+        "$sum": {
+          "$cond": [
+            {
+              "$eq": [
+                "$positionNumber",
+                1
+              ]
+            },
+            1,
+            0
+          ]
+        }
+      }
+    }
+  },
+  {
+    "$project": {
+      "_id": 0,
+      "gridPosition": "$_id",
+      "starts": 1,
+      "wins": 1,
+      "winRatePct": {
+        "$round": [
+          {
+            "$multiply": [
+              {
+                "$divide": [
+                  "$wins",
+                  "$starts"
+                ]
+              },
+              100
+            ]
+          },
+          1
+        ]
+      }
+    }
+  },
+  {
+    "$sort": {
+      "gridPosition": 1
+    }
+  }
+]

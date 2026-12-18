@@ -1,0 +1,71 @@
+[
+  {
+    "$match": {
+      "gridPositionNumber": {
+        "$gte": 1,
+        "$lte": 20
+      }
+    }
+  },
+  {
+    "$group": {
+      "_id": "$gridPositionNumber",
+      "starts": {
+        "$sum": 1
+      },
+      "podiums": {
+        "$sum": {
+          "$cond": [
+            {
+              "$and": [
+                {
+                  "$ne": [
+                    "$positionNumber",
+                    null
+                  ]
+                },
+                {
+                  "$lte": [
+                    "$positionNumber",
+                    3
+                  ]
+                }
+              ]
+            },
+            1,
+            0
+          ]
+        }
+      }
+    }
+  },
+  {
+    "$project": {
+      "_id": 0,
+      "gridPosition": "$_id",
+      "starts": 1,
+      "podiums": 1,
+      "podiumRatePct": {
+        "$round": [
+          {
+            "$multiply": [
+              {
+                "$divide": [
+                  "$podiums",
+                  "$starts"
+                ]
+              },
+              100
+            ]
+          },
+          1
+        ]
+      }
+    }
+  },
+  {
+    "$sort": {
+      "gridPosition": 1
+    }
+  }
+]

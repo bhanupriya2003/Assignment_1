@@ -1,0 +1,162 @@
+[
+  {
+    "$group": {
+      "_id": "$driverId",
+      "entries": {
+        "$sum": 1
+      },
+      "points": {
+        "$sum": "$points"
+      },
+      "wins": {
+        "$sum": {
+          "$cond": [
+            {
+              "$eq": [
+                "$positionNumber",
+                1
+              ]
+            },
+            1,
+            0
+          ]
+        }
+      },
+      "podiums": {
+        "$sum": {
+          "$cond": [
+            {
+              "$and": [
+                {
+                  "$ne": [
+                    "$positionNumber",
+                    null
+                  ]
+                },
+                {
+                  "$lte": [
+                    "$positionNumber",
+                    3
+                  ]
+                }
+              ]
+            },
+            1,
+            0
+          ]
+        }
+      },
+      "top10": {
+        "$sum": {
+          "$cond": [
+            {
+              "$and": [
+                {
+                  "$ne": [
+                    "$positionNumber",
+                    null
+                  ]
+                },
+                {
+                  "$lte": [
+                    "$positionNumber",
+                    10
+                  ]
+                }
+              ]
+            },
+            1,
+            0
+          ]
+        }
+      },
+      "dnf": {
+        "$sum": {
+          "$cond": [
+            {
+              "$eq": [
+                "$positionText",
+                "DNF"
+              ]
+            },
+            1,
+            0
+          ]
+        }
+      }
+    }
+  },
+  {
+    "$sort": {
+      "points": -1
+    }
+  },
+  {
+    "$limit": 10
+  },
+  {
+    "$lookup": {
+      "from": "drivers",
+      "localField": "_id",
+      "foreignField": "id",
+      "as": "d"
+    }
+  },
+  {
+    "$unwind": "$d"
+  },
+  {
+    "$project": {
+      "_id": 0,
+      "driverId": "$_id",
+      "driver": "$d.name",
+      "entries": 1,
+      "points": 1,
+      "wins": 1,
+      "podiums": 1,
+      "pointsPerStart": {
+        "$round": [
+          {
+            "$divide": [
+              "$points",
+              "$entries"
+            ]
+          },
+          2
+        ]
+      },
+      "top10RatePct": {
+        "$round": [
+          {
+            "$multiply": [
+              {
+                "$divide": [
+                  "$top10",
+                  "$entries"
+                ]
+              },
+              100
+            ]
+          },
+          1
+        ]
+      },
+      "dnfRatePct": {
+        "$round": [
+          {
+            "$multiply": [
+              {
+                "$divide": [
+                  "$dnf",
+                  "$entries"
+                ]
+              },
+              100
+            ]
+          },
+          1
+        ]
+      }
+    }
+  }
+]

@@ -1,0 +1,11 @@
+year,round,driverId,gridPositionNumber,positionNumber,positionsGained,grandPrixId
+2026,20,max-verstappen,21.0,2.0,19.0,sao-paulo
+2016,13,lewis-hamilton,21.0,3.0,18.0,belgium
+2019,11,sebastian-vettel,20.0,2.0,18.0,germany
+2021,15,max-verstappen,20.0,2.0,18.0,russia
+2026,13,kimi-antonelli,19.0,1.0,18.0,italy
+2016,15,sebastian-vettel,22.0,5.0,17.0,singapore
+2019,20,carlos-sainz-jr,20.0,3.0,17.0,brazil
+2017,15,sebastian-vettel,20.0,4.0,16.0,malaysia
+2017,19,lewis-hamilton,,4.0,16.0,brazil
+2018,18,max-verstappen,18.0,2.0,16.0,united-states

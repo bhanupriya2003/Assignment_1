@@ -1,0 +1,26 @@
+{
+ "races": 256,
+ "driver_entries": 5207,
+ "seasons": "2015-2026",
+ "excluded_grid_null_or_gt20": 213,
+ "grid_null": 147,
+ "races_without_grid1_starter": [
+  1040
+ ],
+ "pole_vs_p2_chi2": 53.0,
+ "pole_vs_p2_p": 3.33e-13,
+ "pole_win_ci95": [
+  49.2,
+  61.3
+ ],
+ "p2_win_ci95": [
+  18.7,
+  29.0
+ ],
+ "wins_from_p1_p2": 201,
+ "share_wins_from_p1_p2": 78.5,
+ "wins_from_top3": 226,
+ "share_wins_from_top3": 88.3,
+ "winners_from_outside_top5": 16,
+ "median_winner_grid": 1.0
+}

@@ -1,0 +1,30 @@
+[
+  {
+    "$match": {
+      "gridPositionNumber": {
+        "$gte": 1,
+        "$lte": 20
+      }
+    }
+  },
+  {
+    "$group": {
+      "_id": "$gridPositionNumber",
+      "starts": {
+        "$sum": 1
+      }
+    }
+  },
+  {
+    "$project": {
+      "_id": 0,
+      "gridPosition": "$_id",
+      "starts": 1
+    }
+  },
+  {
+    "$sort": {
+      "gridPosition": 1
+    }
+  }
+]
