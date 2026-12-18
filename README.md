@@ -5,7 +5,6 @@
 **A synthetic library database, cleaned and validated in MongoDB, and analysed with queries and aggregation pipelines.**
 
 ![MongoDB](https://img.shields.io/badge/MongoDB-Atlas%20%2B%20Compass-47A248?logo=mongodb&logoColor=white)
-![mongosh](https://img.shields.io/badge/mongosh-scripts-13AA52?logo=mongodb&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-data%20generator-3776AB?logo=python&logoColor=white)
 ![Data](https://img.shields.io/badge/data-synthetic-orange)
 
